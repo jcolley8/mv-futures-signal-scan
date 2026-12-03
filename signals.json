@@ -2,8 +2,8 @@
  "dashboard": "MV Futures Signal Scan",
  "owner": "Jared Colley, Chief Innovation Officer, Mount Vernon School & MV Ventures",
  "created": "2026-08-13",
- "last_updated": "2026-11-18",
- "scan_count": 49,
+ "last_updated": "2026-12-02",
+ "scan_count": 50,
  "cadence": "Daily, 12:00 PM ET",
  "memory_model": "cumulative",
  "signals": [
@@ -11996,7 +11996,7 @@
    "source_date": "2026-10-22",
    "source_type": "news",
    "first_seen": "2026-10-25",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "rest-replay-buys-gist-by-spending-detail",
@@ -14776,7 +14776,7 @@
    "source_date": "2026-11-14",
    "source_type": "study",
    "first_seen": "2026-11-18",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "faculty-written-llm-proof-questions-answered-at-85-percent",
@@ -15020,6 +15020,297 @@
    "source_type": "news",
    "first_seen": "2026-11-18",
    "sightings": 1
+  },
+  {
+   "id": "gao-ies-rebuilt-without-a-workforce-plan",
+   "title": "GAO finds the federal education evidence agency was cut to 22 staff on undocumented grounds and is being rehired piecemeal",
+   "type": "driver",
+   "summary": "GAO-27-109041, released 1 December 2026, finds the Department of Education cut the Institute of Education Sciences from 192 staff to 22 - roughly 90 per cent - in the March 2025 reduction in force, and terminated over 100 IES contracts without consulting the Acting Director. Court filings say the department determined IES needed 20 staff, but neither Education nor IES produced any documentation or analysis supporting that number. IES began rebuilding in September 2025, rehiring at least nine people - at least seven of them previously RIF'd - and posting 12 further vacancies, while still operating with no strategic vision and no workforce plan; GAO's recommendations run to end-2027 and IES only partially agreed.",
+   "so_what": "For at least the next two school years there is no federal referee of what works, so the practical evidence standard in a school becomes a procurement choice it has to author itself rather than a floor somebody else guarantees. The institution best placed to fill that vacuum is the vendor whose product is being evaluated.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "E-Educational",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "U.S. Government Accountability Office",
+   "source_url": "https://www.gao.gov/products/gao-27-109041",
+   "source_date": "2026-12-01",
+   "source_type": "report",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "accreditor-endorses-colleges-noncredit-arm",
+   "title": "A regional accreditor opens a second, parallel quality regime for colleges' non-credit arms",
+   "type": "signal",
+   "summary": "On 20 November 2026 the Higher Learning Commission announced an institution-level Endorsement covering a college's entire portfolio of short-term non-credit credentials - offerings that sit outside accreditation's formal scope. Applications open in March, peer-review panels decide within eight weeks, and HLC expects its first institutional endorsement in early summer 2027. It extends a provider-facing Endorsement HLC launched a year earlier, which runs in cohorts, is valid 24 months, and judges credential relevance, learner protections and financial soundness rather than curriculum.",
+   "so_what": "Quality assurance is decoupling from the credit hour: a college's workforce arm can now carry an independent seal its degree programmes never needed, which gives counsellors and employers a non-degree signal to read and makes 'is it accredited?' the wrong question to teach a Grade 12 student heading into a short-course pathway.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "P-Political",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Inside Higher Ed",
+   "source_url": "https://www.insidehighered.com/news/quick-takes/2026/11/20/accreditor-will-endorse-colleges-short-term-credentials",
+   "source_date": "2026-11-20",
+   "source_type": "news",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "employers-rank-ai-tool-skill-last",
+   "title": "Employers rank ability to use AI tools last of eight hiring skills, and more say AI raised entry-level hiring than cut it",
+   "type": "signal",
+   "summary": "A Gallup-Lumina survey of 2,500 US hiring decision-makers, fielded 5-18 August 2026 and published 1 December 2026, finds only 30 per cent call ability to use AI tools very important in a new hire - last of eight, behind communication (83%), civil discourse (69%), critical thinking (68%), adaptability (65%) and data literacy (41%). Even in the information sector it reaches 46 per cent. On volume, 34 per cent say AI has increased entry-level hiring at their organisation against 23 per cent who say it decreased it, and 48 per cent expect AI to make degrees more important over five years against 26 per cent who expect less - the inverse of the public, where 46 per cent of US adults said in June that AI would devalue degrees. The sample is an opt-in employer panel with no published margin of error.",
+   "so_what": "The AI-literacy graduation requirements now spreading optimise for the skill employers rank lowest, while the capability they report as hardest to find in entry-level hires - critical thinking, 48 per cent say it is scarce - is precisely what AI-assisted coursework is suspected of eroding. A school could satisfy the new requirement and degrade the actual hiring signal at the same time.",
+   "likelihood": "actual",
+   "episteme": [
+    "EC-Economic",
+    "E-Educational",
+    "T-Technological",
+    "S-Social"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "Gallup / Lumina Foundation",
+   "source_url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+   "source_date": "2026-12-01",
+   "source_type": "data",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "china-export-controls-reach-robot-simulation-software",
+   "title": "China's robot export controls cover simulation environments and training-data systems, not just hardware",
+   "type": "driver",
+   "summary": "On 30 November 2026 China's Ministry of Commerce and the General Administration of Customs jointly imposed licensing controls, effective 29 December, on certain legged and wheeled-legged robots, the integrated joints built for them, and dexterous hands, with hardware triggers keyed to weight, operating temperature, speed, communications and mobility. The software and technology scope is materially broader: robot operating systems, simulation environments, and data-collection and model-training systems for legged robots, plus technologies for dexterous hands, multimodal sensing, motion control, navigation, human-robot interaction and multi-robot coordination.",
+   "so_what": "Controlling the simulator and the training-data pipeline rather than only the machine means a school robotics programme's software stack can fall inside an export-licence regime even when its hardware does not - and the free Chinese simulation environments and ROS distributions quietly underpinning competitive robotics teams are exactly what the regime names.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "EC-Economic",
+    "T-Technological",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Robotics & Fabrication",
+   "source_name": "The Robot Report",
+   "source_url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+   "source_date": "2026-11-30",
+   "source_type": "news",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "attention-rhythm-claim-reopened-after-four-years",
+   "title": "Nature Human Behaviour reopens whether attention samples rhythmically, and a four-year dispute lands unresolved",
+   "type": "signal",
+   "summary": "On 23 November 2026 Nature Human Behaviour published a Matters Arising by Vinck, Uran, Tosato and Schneider challenging the statistical method behind Brookshire's 2022 paper arguing that putative rhythms in attentional switching are explained by aperiodic temporal structure, together with Brookshire's same-day Reply. The dispute is whether periodic and aperiodic structure in behavioural time-series can be distinguished at all; the reply leans on simulation code and borrows a background-noise estimation approach from climate-series analysis. The exchange was accepted 16 September 2026 against a received date of 19 October 2022 - a four-year adjudication that ends in clarification rather than resolution.",
+   "so_what": "The classroom claim that attention arrives in discrete 4-8 Hz samples underwrites both 'natural attention chunk' pacing advice and the consumer attention-monitoring devices now reaching schools, and the field cannot yet agree the method detects anything real. A school buying attention analytics is standardising on a measurement still being litigated in its founding journal.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Neuroscience & Psychology",
+   "source_name": "Nature Human Behaviour (Matters Arising and Reply)",
+   "source_url": "https://www.nature.com/articles/s41562-026-02612-3",
+   "source_date": "2026-11-23",
+   "source_type": "journal",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "one-caffeinated-drink-a-week-shows-up-in-cortex",
+   "title": "Cortical surface differences appear at one caffeinated drink a week in 9,632 ABCD children",
+   "type": "signal",
+   "summary": "King's College London's Institute of Psychiatry, Psychology and Neuroscience analysed 9,632 children aged 9-11 in the US Adolescent Brain Cognitive Development study and found higher caffeine intake - mostly from soft drinks rather than coffee - associated with lower cortical surface area across 22 regions spanning all four lobes, surviving adjustment for household socioeconomic factors. Differences in overall surface area were detectable at one caffeinated drink per week versus none. Shorter sleep and lower surface area partly accounted for the caffeine-mental-health link at six months; at 18 months only the surface-area pathway remained. The authors state they cannot comment on causality.",
+   "so_what": "The dose that registers sits far below what any school would recognise as a caffeine problem - a single weekly soda, not an energy-drink habit - which pulls vending machines, fundraiser concessions and treat culture inside the sleep-policy conversation rather than beside it. Screen-focused sleep messaging is addressing one of two inputs, and plausibly the one families find easier to argue about.",
+   "likelihood": "probable",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "I-Environmental"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "King's College London IoPPN (Biological Psychiatry: CNNI)",
+   "source_url": "https://www.eurekalert.org/news-releases/1147922",
+   "source_date": "2026-10-15",
+   "source_type": "study",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "white-roof-rct-cognition-kerala",
+   "title": "White roof paint bought 1.3C and a 6.4 per cent cognitive gain in Kerala pre-schools, with no attendance effect",
+   "type": "signal",
+   "summary": "A randomised controlled trial in government anganwadi pre-schools in Thiruvananthapuram district, Kerala, published in Climatic Change on 20 November 2026 by Benston John, E. Somanathan and Rohini Somanathan, painted roofs with white reflective paint. Indoor temperature fell about 1.3C (roof maximum 43C against 54C in controls; ceiling average 33C against 37C), staff reported significantly lower thermal discomfort, and children's performance on a puzzle-based cognitive assessment rose roughly 6.4 per cent of the baseline mean. Attendance showed no detectable effect.",
+   "so_what": "The learning gain arrived with no attendance gain, meaning heat was degrading the children already in the room rather than keeping them away - so an attendance dashboard will never surface the loss, and the cheapest intervention is on the roof rather than in the mechanical room. For a school weighing a chiller replacement, the marginal cognitive return per dollar may be paint.",
+   "likelihood": "actual",
+   "episteme": [
+    "I-Environmental",
+    "E-Educational",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "Climatic Change (Springer)",
+   "source_url": "https://link.springer.com/article/10.1007/s10584-026-04341-y",
+   "source_date": "2026-11-20",
+   "source_type": "journal",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "reinsurance-softens-while-school-premiums-climb",
+   "title": "Wholesale catastrophe reinsurance is set to fall by double digits into 2027 while district property premiums keep rising",
+   "type": "signal",
+   "summary": "Business Insurance reported on 30 November 2026 that JPMorgan expects further double-digit declines in property catastrophe reinsurance pricing at the 1 January 2027 renewals, driven by strong reinsurer returns and an influx of new forms of capital. Moody's, surveying 40 primary insurers, had already recorded property catastrophe prices down more than 20 per cent in the 18 months since 2024, with insurance-linked securities capacity at roughly $145 billion on Aon estimates, up more than $50 billion in under five years. District-level renewals in the same period continued to be booked at increases.",
+   "so_what": "If the cheapest layer of the risk stack is getting cheaper while the school's own invoice still rises, the gap is not climate risk - it is the school's loss history, deductible structure and valuation schedule, all of which are negotiable. Business offices treating insurance as an uncontrollable climate line item will keep paying for a hard market that has already ended upstream.",
+   "likelihood": "probable",
+   "episteme": [
+    "EC-Economic",
+    "I-Environmental",
+    "P-Political"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "Business Insurance",
+   "source_url": "https://www.businessinsurance.com/report-reinsurance-pricing-to-fall-further-next-year/",
+   "source_date": "2026-11-30",
+   "source_type": "news",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "aei-negative-net-migration-through-2028",
+   "title": "AEI projects US net migration stays negative through 2028 and breakeven job growth falls to roughly zero",
+   "type": "driver",
+   "summary": "AEI's 'Macroeconomic Implications of Immigration Flows, 2025-2028: December 2026 Update', published 1 December 2026, projects net migration of -890,000 to -340,000 for 2026, -1.2 million to roughly zero for 2027, and -1.2 million to +230,000 for 2028. At the midpoint of the 2026 projection the US population declines outright. Breakeven employment growth - the monthly job gain needed to hold unemployment steady - is put at 15,000 to 30,000 jobs a month in 2026 and between -25,000 and +30,000 in 2027 and 2028, against a GDP growth drag of 0.1 to 0.2 percentage points a year.",
+   "so_what": "A near-zero breakeven breaks the labour-market signals schools use to read family in-migration: a metro can post healthy employment numbers while losing households. Enrolment forecasts anchored to local economic strength will overshoot, and the multi-year facility and staffing plans built on them are the first thing to fail.",
+   "likelihood": "probable",
+   "episteme": [
+    "EC-Economic",
+    "P-Political",
+    "S-Social"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Demographics & Migration",
+   "source_name": "American Enterprise Institute",
+   "source_url": "https://www.aei.org/research-products/report/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+   "source_date": "2026-12-01",
+   "source_type": "report",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "ons-british-nationals-net-emigration-137000",
+   "title": "UK net migration halves to 77,000 while British nationals post net emigration of 137,000",
+   "type": "signal",
+   "summary": "ONS provisional long-term international migration estimates published 26 November 2026 put UK net migration for the year ending June 2026 at 77,000, more than halved from an updated 204,000 and, excluding COVID years, the lowest since 1997. Immigration fell 17 per cent to 738,000 while emigration held broadly stable at 661,000. The under-covered line is the nationality split: non-EU+ net migration was +258,000 and EU+ was -45,000, but British nationals ran at -137,000, with 245,000 British citizens emigrating. Study arrivals fell 11 per cent to 257,000 while 155,000 people who originally arrived to study left.",
+   "so_what": "Net emigration of 137,000 British nationals is a departure of settled, mostly working-age households - the cohort that fills school rolls and pays local tax - masked in the headline by arrivals who are disproportionately students who then leave. A school system reading only the net figure will miss that its resident family base is thinning while its transient population churns.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "EC-Economic",
+    "P-Political"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Demographics & Migration",
+   "source_name": "UK Office for National Statistics",
+   "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+   "source_date": "2026-11-26",
+   "source_type": "data",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "benchtop-dna-synthesizers-get-an-authorization-lock",
+   "title": "Federal funding now requires DNA synthesizers that refuse to run without permission",
+   "type": "driver",
+   "summary": "The National Policy for Nucleic Acid Synthesis Screening (NSTM-6), issued 5 November 2026 under EO 14292, conditions all federal research funding on buying synthetic nucleic acids and benchtop synthesis equipment only from HHS-listed Adherent Suppliers. Benchtop machines must default to Tier 1 operation, starting synthesis only on a valid authorization from a NIST-verified Screener, with tamper-resistant logs synced at least quarterly; offline Tier 2 operation requires NIST verification. The clock runs from release: NIST standards at day 90, first supplier list at day 160, mandatory sourcing of reagents at day 250 and of equipment at day 340, with penalties up to five years of federal-funding ineligibility attributable to the institution rather than the individual researcher.",
+   "so_what": "Permission-to-synthesise turns a lab instrument into a licensed endpoint, and the know-your-customer burden flows downhill to any school whose biotech programme, dual-enrolment partner or science-fair student orders DNA through a university account. Student research acquires an institutional compliance owner before it acquires a teacher.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "T-Technological",
+    "ME-Moral/Ethical",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Biotechnology",
+   "source_name": "White House OSTP / National Security Memorandum NSTM-6",
+   "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf",
+   "source_date": "2026-11-05",
+   "source_type": "policy",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "vr-peer-exclusion-paradigm-430-schoolchildren",
+   "title": "A conversational VR rig reliably makes 8-16 year olds feel excluded by their peers",
+   "type": "signal",
+   "summary": "A three-study paper published 27 November 2026 in Virtual Reality (UniTyLab, Heilbronn University of Applied Sciences, with Italian mainstream-school samples) tested a conversational VR paradigm on 430 children and adolescents aged 8-16 across samples of 150, 163 and 117. Scripted exclusion-oriented dialogue produced substantial perceived exclusion, while an AI-supported inclusion-oriented variant produced considerably lower exclusion scores, and presence ratings supported VR as a social research setting. Usability in Study 2 remained below benchmark and physical comfort varied widely; the authors recommend the system only for closely supervised sessions.",
+   "so_what": "Social ostracism is now a dial a researcher can turn on a school-aged child, and the same LLM-driven NPC machinery that lowers exclusion can raise it - so the next wave of social-emotional learning products will ship with a capability functionally indistinguishable from a bullying simulator. Schools will be asked to consent to studies whose independent variable is their pupils' felt rejection, with no existing review category that fits.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "T-Technological",
+    "ME-Moral/Ethical",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Gaming, VR, AR & Virtual Worlds",
+   "source_name": "Virtual Reality (Springer) / Heilbronn University of Applied Sciences",
+   "source_url": "https://link.springer.com/article/10.1007/s10055-026-01553-6",
+   "source_date": "2026-11-27",
+   "source_type": "journal",
+   "first_seen": "2026-12-02",
+   "sightings": 1
+  },
+  {
+   "id": "physicians-refuse-the-attestation-schools-must-collect",
+   "title": "Washington schools become the collection point for a form the medical profession says it will not sign",
+   "type": "signal",
+   "summary": "From 3 December 2026 Washington K-12 girls' teams must hold a physician-signed form verifying sex assigned at birth, under Initiative 638, passed with about 56 per cent of the vote. The WIAA unveiled an attestation form on 18 November; the Washington State Medical Association said on 17 November that the initiative permits only reproductive anatomy, genetic makeup or endogenous testosterone as evidence - explicitly not a paediatrician's long-standing knowledge of the patient - and that none of the three is medically necessary, so signing is unethical. Out-of-pocket testosterone or karyotype testing runs roughly $80 to $1,000, insurers are unlikely to cover it, and King County Superior Court was weighing a preliminary injunction as the deadline arrived.",
+   "so_what": "The structural novelty is a compliance deadlock rather than the underlying dispute: the school is made the collection point for a document the credentialing profession has declared it will not produce, so eligibility turns on which families can pay for private testing. The pattern - a legislature routing a verification duty through clinicians who decline it, with the school absorbing the gap - is reusable for age assurance, medical exemptions and disability documentation.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "ME-Moral/Ethical",
+    "S-Social",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Wildcards & Periphery",
+   "source_name": "KNKX Public Radio",
+   "source_url": "https://www.knkx.org/sports/2026-12-02/washington-schools-physicians-split-on-how-to-comply-with-ban-on-transgender-students-in-girls-sports",
+   "source_date": "2026-12-02",
+   "source_type": "news",
+   "first_seen": "2026-12-02",
+   "sightings": 1
   }
  ],
  "critical_uncertainties": [
@@ -15117,7 +15408,7 @@
    ],
    "first_identified": "2026-08-13",
    "last_revised": "2026-10-28",
-   "status_note": "Carried forward unrevised; poles and watch indicators stand and no indicator formally fired. But the strongest single item in weeks lands squarely on the measurement point this uncertainty has been stuck on. A pre-registered RCT across 7,200 students, 42 instructors and 19 universities over three semesters finds AI tools designed by the course's own instructor raise learning on proctored, AI-free exams by +0.32 SD (SE 0.13, p=0.019), against a delayed-adoption control in which students were already using AI ad hoc. That is the unassisted outcome measurement the last revision said almost nobody was doing, and it comes back positive. Two qualifications keep the poles where they are: the sample is undergraduate rather than school-aged, and engagement (-0.07 SD) and satisfaction (-0.11 SD) were flat, meaning the benefit is invisible to every metric a school actually collects. The result reads as evidence for pole C rather than pole A - what moved was not access to AI but who authored the interaction - and it pushes the interaction-architecture watch indicator closer to firing. Against it, 61 faculty-authored questions written expressly to defeat LLMs were still answered at 83-85 per cent, so the cheap defensive move on the other side of the same question does not work."
+   "status_note": "Carried forward unrevised; poles and watch indicators stand and no indicator fired in fourteen days. The one genuinely new item comes from the demand side rather than the laboratory, and it is awkward for everyone. Gallup and Lumina asked 2,500 US hiring decision-makers which skills matter in a new hire: ability to use AI tools finished last of eight at 30 per cent, behind communication at 83, civil discourse at 69, critical thinking at 68 and adaptability at 65, and reaching only 46 per cent even inside the information sector. Employers are not asking schools for AI fluency; they are asking for the dispositions this uncertainty suspects AI use erodes, and 48 per cent say critical thinking is already hard to find in entry-level hires. That does not resolve the amplification-versus-deskilling question, but it removes one of the comfortable exits from it - the hope that whatever AI costs a student in formation is repaid in market value for the skill itself. It is an opt-in employer panel with no published margin of error, so treat the levels loosely and the ranking seriously. Two existing items re-surfaced independently this scan and are strengthening rather than new: the 19-university instructor-designed-AI RCT, and the Technion finding that six-year-olds do not recruit control networks while talking to a chatbot. The interaction-architecture indicator remains the closest to firing."
   },
   {
    "id": "cu-evidence",
@@ -15134,7 +15425,8 @@
     "What a selective college puts in place of a retired measure — whether UNC's dropped essay-quality score is replaced by another vendor product, by supervised or observed artefacts, or by nothing at all",
     "Whether any school follows a retirement with a public statement of what it can no longer claim to know about its students",
     "Where process and provenance data — keystroke, clipboard and model-call logs — ends up being held, and whether a school can obtain, refuse or be compelled to produce it for its own students",
-    "Whether any school audits AI-assisted marking for directional bias rather than for agreement - reliability and accuracy have come apart, and a highly consistent marker with a systematic upward drift would pass every check a school currently runs"
+    "Whether any school audits AI-assisted marking for directional bias rather than for agreement - reliability and accuracy have come apart, and a highly consistent marker with a systematic upward drift would pass every check a school currently runs",
+    "What replaces the federal what-works function while IES is rebuilt - whether states, accreditors, philanthropies or edtech vendors supply the efficacy adjudication, and whether any school writes down which of those it is now relying on"
    ],
    "signals": [
     "scale-k12-causal-evidence-base-still-thin",
@@ -15272,8 +15564,8 @@
     "uc-weighs-state-accountability-test-as-admissions-instrument"
    ],
    "first_identified": "2026-09-07",
-   "last_revised": "2026-11-18",
-   "status_note": "Revised. The poles hold, but this week closed off both of the school's standard escapes from the measurement problem at once, which the framing had treated as independent. On one side, 75 college questions across 17 disciplines - 61 written by 37 faculty with the explicit intent of being LLM-proof - were answered at roughly 83 per cent without course materials and 85 per cent with them, across five distinct AI-proofing strategies, none of which restored integrity. Assessment redesign, the cheap answer, fails on measurement. On the other, an agentic model marking 20-mark handwritten mid-terms for 60 students reached r = 0.97 against the instructor, MAE 0.85 marks and ICC 0.96 on retest a week apart - making the expensive answer, supervised paper assessment, economically viable for the first time - while carrying a systematic AI-positive bias of 0.68 marks. That is a new shape for this uncertainty: not an instrument that fails, but one that is highly reliable and quietly directional, which no existing watch indicator catches. A seventh indicator is added. Three further items fit the established shape: West Virginia's Treasurer cannot produce a count of the microschools it funds, estimating 1,709 students via the Hope portal against 53 paid providers and no classroom inspection; a Harvard FXB analysis of Illinois SB 1560 puts the SAEBRS screener's positive predictive value at 0.19 to 0.74, meaning a mandate can generate four false positives in five; and a three-site preregistered RCT of executive-function training for 116 adolescents with ADHD returns a null primary outcome (d = -0.14, p = .449) with a positive result surviving only in the unadjusted per-protocol subset."
+   "last_revised": "2026-12-02",
+   "status_note": "Revised - one watch indicator added. The poles hold, but this uncertainty has so far tracked instruments degrading from unrelated directions: consent rules, fraudulent panels, grading floors, detectors that do not work. GAO-27-109041, released 1 December, is the first case of an instrument being removed outright rather than decaying. The Institute of Education Sciences was cut from 192 staff to 22 in the March 2025 RIF, with over 100 contracts terminated without consulting the Acting Director, and neither Education nor IES could produce any documentation or analysis supporting the figure of 20 staff that court filings say the department settled on. Rebuilding has reached roughly nine rehires and twelve posted vacancies, with no strategic vision and no workforce plan, and GAO's own recommendations run to end-2027. For the next two school years there is no federal referee of what works, which means the evidence standard a school operates to becomes an explicit procurement choice - and the party best positioned to supply the missing adjudication is the vendor being adjudicated. Separately, the Nature Human Behaviour exchange on whether attentional rhythms can be distinguished from aperiodic structure at all closed after four years in clarification rather than resolution, which matters because that literature underwrites the attention analytics now being sold into classrooms. The added indicator asks what fills the IES vacuum."
   },
   {
    "id": "cu-credential",
@@ -15408,7 +15700,7 @@
    ],
    "first_identified": "2026-08-13",
    "last_revised": "2026-11-05",
-   "status_note": "Carried forward unrevised; poles stand and no watch indicator fired, but the mechanism acquired a sharper measure than the ones currently being watched. Richmond Fed CPS microdata show recent graduates aged 22-27 now average 22.7 weeks of unemployment against 24.8 for all workers - a two-week advantage, down from the 15.1 against 22.3 weeks that held across 1994-2018 - while headline graduate unemployment sits at 5.2 per cent, its lowest in a year. The degree is not failing to place people; it has stopped placing them faster, which is a repricing that incidence statistics cannot see and that converts a school's placement rate into a misleading number. Within the graduate pool the spread widened (26.8 weeks for non-White graduates against 19.9 for White graduates). A New York Fed companion finds the expectations side miscalibrated in the opposite direction: since 2022 workers expect a 53.0 per cent job-finding rate against 58.8 per cent realised, with the largest error, 7.5 points of under-estimation, among those with high school or less - the cohort schools steer toward the alternative pathway. Both are duration-and-expectation effects, not hiring-volume effects, and neither moves the existing indicators, so the uncertainty is carried as framed."
+   "status_note": "Carried forward unrevised; poles stand and no watch indicator fired, but both poles drew evidence on the same day, which is the useful part. For pole A, Gallup and Lumina find 48 per cent of 2,500 US hiring decision-makers expect AI to make college degrees more important over five years against 26 per cent who expect less, and 34 per cent say AI has increased entry-level hiring against 23 per cent who say it decreased it. That is close to the inverse of the public, where 46 per cent of US adults said in June that AI would devalue the degree - so employer belief and household belief are now moving in opposite directions, and the tuition decision is being made on the household's reading. For pole B, the Higher Learning Commission announced on 20 November an institution-level Endorsement covering a college's entire non-credit portfolio, with applications opening in March and the first award expected in early summer 2027. That is a second quality-assurance regime standing up alongside accreditation rather than inside it, which is what repricing looks like structurally rather than rhetorically. The watch indicator on employers formally dropping degree requirements now has a counterweight: employers saying the opposite out loud."
   },
   {
    "id": "cu-liability",
@@ -15528,7 +15820,7 @@
    ],
    "first_identified": "2026-09-02",
    "last_revised": "2026-11-16",
-   "status_note": "Carried forward unrevised two days after revision; the sixth watch indicator added on 16 November - whether efficacy evidence enters the standard of care or is excluded from it - has already drawn two further items, which is unusually fast and worth noting without treating as movement. A preregistered three-site RCT of Goal Management Training for 116 adolescents with ADHD returns a null primary outcome, and a Harvard FXB analysis puts a widely used school screener's positive predictive value as low as 0.19 against a 2027-28 Illinois mandate: in both cases the school is obliged to deliver and document something whose benefit is unevidenced. Separately, and from an unexpected direction, Adrian Flux and Tokio Marine HCC have written the first UK household policy covering domestic humanoid robots, with 'emergency retrieval or safe shutdown after a sudden unexpected malfunction' as a named peril. That is an actuary, not a regulator, writing the first enforceable definition of machine misbehaviour, arriving as a renewal document - the clearest instance yet of the pole-A mechanism forming outside any body a school can petition. Pole A continues to accumulate the specific evidence; pole B continues to lack it."
+   "status_note": "Carried forward unrevised, but with a note that the poles may be incomplete rather than wrong. Both poles assume a duty that can be discharged - either documented duty governs practice, or it is absorbed as overhead. Washington has produced a duty that cannot be discharged at any level of diligence. From 3 December, K-12 girls' teams must hold a physician-signed attestation of sex assigned at birth under Initiative 638; the Washington State Medical Association said on 17 November that the statute admits only reproductive anatomy, genetic makeup or endogenous testosterone as evidence, none of which is medically necessary, and that signing is therefore unethical. The school is the collection point for a document the credentialing profession has said it will not write, and private testing runs $80 to $1,000. One state, one statute, with an injunction pending, so this is not yet movement - but if a second instance appears the framing needs a third pole for undischargeable duty. Two further items reinforce without shifting: NSTM-6 attributes up to five years of federal-funding ineligibility to the institution rather than the researcher for nucleic-acid synthesis sourcing, and a VR paradigm validated on 430 children aged 8-16 produces measurable peer exclusion on demand, with no review category that obviously fits it."
   },
   {
    "id": "cu-boundary",
@@ -15622,7 +15914,7 @@
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-11-07",
-   "status_note": "Carried forward unrevised; poles and watch indicators stand and no indicator fired in eleven days. A quiet week here, and the one relevant item cuts against the direction this uncertainty assumes. GDC's November survey finds the share of game professionals developing for VR, AR or MR has fallen from 8 per cent to 3 per cent year on year, the steepest proportional drop of any platform category, with 34 per cent of respondents laid off in the past two years. The equipped student is usually imagined as arriving with more capable hardware; this is the supply of things to do with it thinning, which would push the question toward prescription eyewear and accommodation hardware rather than immersive platforms - the one branch where the corpus already expects movement. Logged alongside it: the first household insurance policy naming safe shutdown of a domestic humanoid as a covered peril, which is where the possession-versus-data-flow distinction in the third watch indicator will probably be settled, by underwriters rather than by schools."
+   "status_note": "Re-confirmed; no new evidence either way in 25 days, and no watch indicator fired. The only item touching it this scan arrives from an unexpected direction: a conversational VR paradigm, validated across 430 children aged 8-16 in Italian mainstream schools, reliably induces perceived peer exclusion, with an AI-supported inclusion variant lowering it again. That is equipment reaching past performance and into the student's social state, which the current poles - drawn around assessment integrity and accommodation - do not really contemplate. It is one paper and it does not move the question, but it is worth recording that the boundary may end up being contested over affect rather than over cheating. The quiet continues otherwise: consumer neural hardware has not reached a school-payable price with a documented educational use case, and no disability-discrimination claim over a blanket wearable ban has surfaced."
   }
  ],
  "verification": {
@@ -15632,6 +15924,54 @@
   "note": "Every source URL was fetched and checked against its claim; dates and figures corrected where the source disagreed."
  },
  "scenarios": [
+  {
+   "id": "sc-2026-12-02-challenge-rate",
+   "date": "2026-12-02",
+   "title": "Challenge Rate",
+   "year": 2033,
+   "axis": "Conditional amplification (cu-ai-capability, pole C) x The equipped student is the student (cu-boundary, pole B)",
+   "based_on": [
+    {
+     "id": "cu-ai-capability",
+     "title": "Does routine AI use build human capability or quietly dissolve it?",
+     "pole": "Conditional amplification - AI multiplies the disposition a student already has; those who interrogate a wrong answer pull away, those who click past it gain nothing."
+    },
+    {
+     "id": "cu-boundary",
+     "title": "Where does the student end and the equipment begin?",
+     "pole": "The equipped student is the student - the line collapses, accommodation becomes the default frame for personal hardware, and the school stops policing the boundary."
+    }
+   ],
+   "premise": "By 2033 the boundary argument is settled and nobody at Mount Vernon misses it. Display eyewear is dispensed through optical retail on the same insurance codes as any other corrective lens, captioning and pacing support are bundled in by default rather than granted case by case, and a 2029 consent decree makes the whole stack an accommodation the school may not switch off. Device equity, the thing MV spent four years and a capital campaign on, is simply done: every student in the building arrives with the same hardware and the same model access. What nobody planned for is what universal access made visible. Once the equipment stopped varying, the variation moved somewhere the school cannot provision. The outcome spread did not narrow; it widened, and it now tracks whether a student argues with a wrong answer or accepts it. Because the accommodation generates interaction logs, that disposition is measured, named and reportable. Internally it is called challenge rate.",
+   "personas": [
+    {
+     "role": "Student",
+     "name": "Nadia Okonjo-Reyes, Grade 10",
+     "vignette": "Wednesday, third period, AP Bio. Nadia's lenses came from the optical shop on Roswell Road, same as everyone's. She is running a metabolic pathway model and it gives her an answer about citrate shuttling that feels wrong, so she does the thing she does: makes it show the intermediate, then argues. Twenty minutes. She is right, eventually. On her term summary her challenge rate reads 0.61 against a grade median of 0.22. Tasha sits two seats over with identical glasses and identical access and a rate of 0.11, and they do not talk about it, and Nadia is starting to understand that she is pulling away from her friend in a way nobody is going to call unfair."
+    },
+    {
+     "role": "Teacher",
+     "name": "Marcus Wheeler, Grade 11 humanities",
+     "vignette": "Thursday, planning period, and Marcus has the class interaction view open on the second monitor because he is expected to. It is genuinely useful. He can see that Devon accepted fourteen consecutive model claims about the Reconstruction amendments without once asking for a source, and he can intervene on Friday instead of in March. What he has lost is the old sentence - he's bright, he just needs time - which used to be a teacher's prerogative and a kid's running room. On Tuesday a mother asked what he meant by engaged and he could not retreat into judgment, because the number was on the screen behind him, and it disagreed with him, and she could read it."
+    },
+    {
+     "role": "Parent",
+     "name": "Dana Whitmore, parent of Theo, Grade 8",
+     "vignette": "The December report arrives Monday evening with the grades, which are fine, and the interaction summary, which is not. Theo's challenge rate is 0.14, flagged amber, with a line explaining that this reflects how a student engages rather than what they know. Dana reads it four times. She is paying $58,000 for a school that has told her, in writing, something about her son's character and offered no remedy. By Wednesday she has found a practice in Virginia-Highland that coaches what it calls interrogative habit, $180 an hour, eleven-week wait. She books it, and then sits in the car for a while feeling the shape of what she has just done."
+    },
+    {
+     "role": "Administrator",
+     "name": "Priya Raghunathan, Assistant Head for Academics",
+     "vignette": "Friday, and the trustee question from October is still on her desk: should MV report disposition metrics to colleges, since two peer schools have started and selective admissions offices are asking. Priya has drafted three answers and discarded all three. The part she cannot get around is in the consent decree. The interaction telemetry is a function of the accommodation layer, so the only way to stop generating challenge rate is to stop providing the captioning and pacing support that thirty-one per cent of her students depend on. The measurement exists because the help exists. She writes that sentence down, looks at it, and does not send it."
+    }
+   ],
+   "tension": "Mount Vernon solved access completely and honourably, and the solution manufactured a cleaner sorting mechanism than the one it replaced. When the gap ran on who could afford the hardware, it was the school's problem, it was embarrassing, and it was fixable with money - which is a school's favourite kind of problem. Now that every student has identical equipment, the remaining spread cannot be attributed to provision, so it gets attributed to the child. Worse, it is measurable, because the accommodation that makes the equipment lawful is the same machinery that logs how the student uses it; the help and the surveillance are one object and cannot be separated. And the disposition itself turns out to be purchasable after all, just through a side door at $180 an hour, so the inequity the school eliminated reappears one layer up, now wearing the language of character rather than the language of cost. The uncomfortable possibility is that challenge rate is real, that it genuinely predicts, and that measuring it is the most useful thing MV has ever done for a student like Devon - and that this is exactly why it will not stay inside the building.",
+   "provocations": [
+    "If a measure of how your students engage with AI is accurate and predictive, on what grounds do you refuse to report it to colleges - and can you hold that line once two peer schools have broken it?",
+    "When the data that lets you help a struggling student is generated by the accommodation you are legally required to provide, who at your school has the authority to decide it may not be looked at?",
+    "If the gap you can no longer explain by access gets explained by disposition, what stops your school from slowly converting a pedagogical problem into an admissions criterion?"
+   ]
+  },
   {
    "id": "sc-2026-11-18-signed-off",
    "date": "2026-11-18",
