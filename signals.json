@@ -2,8 +2,8 @@
  "dashboard": "MV Futures Signal Scan",
  "owner": "Jared Colley, Chief Innovation Officer, Mount Vernon School & MV Ventures",
  "created": "2026-08-13",
- "last_updated": "2026-12-02",
- "scan_count": 50,
+ "last_updated": "2026-12-04",
+ "scan_count": 51,
  "cadence": "Daily, 12:00 PM ET",
  "memory_model": "cumulative",
  "signals": [
@@ -566,7 +566,7 @@
    "source_type": "report",
    "first_seen": "2026-08-13",
    "last_seen": "2026-08-13",
-   "sightings": 4
+   "sightings": 5
   },
   {
    "id": "stanford-ai-employment-gap-young-workers",
@@ -13292,7 +13292,7 @@
    "source_date": "2026-10-28",
    "source_type": "study",
    "first_seen": "2026-11-05",
-   "sightings": 2
+   "sightings": 3
   },
   {
    "id": "fda-individualized-feature-space-gene-editing",
@@ -15311,6 +15311,322 @@
    "source_type": "news",
    "first_seen": "2026-12-02",
    "sightings": 1
+  },
+  {
+   "id": "school-admin-records-fail-mental-health-prediction",
+   "title": "Inspection grades and attendance barely predict student mental health",
+   "type": "signal",
+   "summary": "A Ferdinand, Rimfeld et al. study published in Nature Mental Health on 4 December 2026 (preprint posted February 2026) linked National Pupil Database and Ofsted administrative records to psychopathology measured at ages 7, 12, 16 and 21 in 6,398 Twins Early Development Study participants. Raw administrative measures explained 0.3-3.9 per cent of variance; after adjusting for polygenic scores, family socioeconomic status and age-7 mental health this fell to 0.3-0.4 per cent cross-sectionally and 0.4-0.9 per cent longitudinally. Students' own perceived school environment explained far more (adjusted R-squared 0.13 to 0.21), with administrative records adding only 0.01-0.02 on top.",
+   "so_what": "Every early-warning dashboard built on attendance flags and inspection grades is mining a signal worth under half a per cent of variance, so schools are buying monitoring infrastructure that cannot do the job it is sold for. The predictive weight sits in what students perceive, which means the periodic climate survey a school treats as soft public relations is in fact its strongest instrument.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "P-Political",
+    "S-Social",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "Ferdinand, Suarez, Musial, Rastle, Rimfeld et al. (Research Square preprint of Nature Mental Health paper)",
+   "source_url": "https://www.researchsquare.com/article/rs-8681038/latest",
+   "source_date": "2026-12-04",
+   "source_type": "study",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "chatbots-raise-peer-help-not-professional-help",
+   "title": "AI mental-health chatbot use raises peer help-seeking, not professional",
+   "type": "signal",
+   "summary": "A JAMA Network Open cross-sectional survey published 30 November 2026 polled 1,500 weighted US young adults aged 18-24 via YouGov (fielded 17 May to 4 June 2026) using PHQ-9 and GAD-7. 34.1 per cent reported lifetime use of AI chatbots for mental health support, 27.0 per cent in the past 30 days and 3.6 per cent daily. Past-30-day use was associated with higher odds of seeking support from friends (aOR 1.50) and family (aOR 1.63) but showed no association with seeking help from a mental health professional (aOR 1.01); daily users showed no association with informal help-seeking at all, alongside elevated depressive (aOR 2.29) and anxiety (aOR 1.88) symptom odds.",
+   "so_what": "The chatbot is not replacing the counsellor; it appears to sit earlier in the chain than peers and parents while leaving the step up to professional care untouched, so a school counselling service should expect rising disclosure inside friendship groups without a matching rise in referrals. The 3.6 per cent daily users are the inverse case, connected to nobody, and are exactly the cohort a disclosure-driven pastoral system is structurally blind to.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "T-Technological",
+    "E-Educational",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "JAMA Network Open",
+   "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148",
+   "source_date": "2026-11-30",
+   "source_type": "journal",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "fewer-treated-teens-despite-rising-treatment-share",
+   "title": "Teen depression fell a quarter while the number treated declined",
+   "type": "signal",
+   "summary": "A JAMA Psychiatry study by Breslau, McBain, Stein et al., announced by RAND on 2 December 2026, analysed 45,618 adolescents in the National Survey on Drug Use and Health 2021-2024 and found major depressive episodes dropped by more than a quarter, consistently across ages 12-13, 14-15 and 16-17 and both sexes, with no clear divergence by race, ethnicity, income or rurality. Treatment receipt among those with a major depressive episode rose from 41.8 per cent in 2021 to 52.2 per cent in 2024, but the total number of adolescents treated fell, meaning the system reached a larger share of a smaller group rather than expanding capacity. Nearly half of depressed adolescents in 2024 still received no treatment.",
+   "so_what": "The coverage gain is an artefact of a shrinking denominator, so the moment prevalence stops falling the same capacity reverts to covering roughly 42 per cent, and a school that reads the headline as the crisis easing will have cut counselling posts exactly when the arithmetic reverses. The uniformity of the decline across every demographic cut also argues against school-level programmes as the cause: something population-wide moved, and no school can claim credit or replicate it.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "P-Political",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "RAND Corporation",
+   "source_url": "https://rand.org/news/press/2026/12/adolescent-depression-trend-reversed-as-share-receiving.html",
+   "source_date": "2026-12-02",
+   "source_type": "report",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "experienced-workers-crowd-the-entry-rung",
+   "title": "Veteran workers are now half the queue for entry-level jobs",
+   "type": "signal",
+   "summary": "Indeed Hiring Lab and Glassdoor Economic Research reported on 18 November 2026 that senior-level postings rose 19.2 per cent since January 2025 while entry-level and mid-level postings each fell about 4 per cent, and entry-level's share of postings slid from roughly 49 per cent in late 2023 to 45.3 per cent in September 2026. The under-covered figure: as of May 2026, almost half of all applications from workers with ten or more years of experience were submitted to entry-level roles. Underemployment one year after graduation hit 50.4 per cent for the class of 2025, against just under 40 per cent for most of the prior decade.",
+   "so_what": "The bottleneck is not that entry jobs vanished but that experienced adults are now queueing for them, so school career programmes built on getting a foot in the door are routing students into a line where they are structurally outbid on the one axis they cannot improve. The defensible advantage shifts from credential signalling to portfolio evidence a 22-year-old can produce that a 35-year-old will not bother to.",
+   "likelihood": "actual",
+   "episteme": [
+    "EC-Economic",
+    "S-Social",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "Indeed Hiring Lab / Glassdoor Economic Research",
+   "source_url": "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+   "source_date": "2026-11-18",
+   "source_type": "report",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "stayer-multiplier-prices-stem-masters-down",
+   "title": "A new estimator puts 15 per cent on the STEM master's penalty",
+   "type": "signal",
+   "summary": "NBER working paper 36014 by George Borjas, issued 16 November 2026, introduces a 'stayer multiplier' identification strategy for temporary high-skill visa programmes, arguing that an instrumental-variable coefficient scaled by the observed count of temporary workers captures the full effect including those who never leave. Using American Community Survey data on roughly 1.2 million H-1B and OPT workers employed in 2019, it estimates that natives with science and engineering degrees earn about 3.3 per cent less, rising to a 15-16 per cent wage reduction for natives holding master's degrees in computing or electrical and computer engineering, with reduced full-time year-round work among the most exposed.",
+   "so_what": "The field in which schools most confidently tell families to go deeper and get the master's is the exact field where this estimate finds the steepest marginal wage penalty, which turns postgraduate STEM advising from a safe default into a claim that now needs evidence. It also means immigration policy, not curriculum quality, is quietly setting the return on a school's flagship STEM pathway.",
+   "likelihood": "probable",
+   "episteme": [
+    "EC-Economic",
+    "P-Political",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Demographics & Migration",
+   "source_name": "National Bureau of Economic Research",
+   "source_url": "https://www.nber.org/papers/w36014",
+   "source_date": "2026-11-16",
+   "source_type": "study",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "special-education-pipeline-halves-as-demand-grows",
+   "title": "Virginia's special education pipeline fell 34 per cent as caseloads grew",
+   "type": "signal",
+   "summary": "A Virginia Department of Education report delivered on 1 December 2026, a mandated update to the 2020 JLARC review, records 755 special education teacher vacancies as the state's most critical shortage area. Supply collapsed in parallel: the special education teacher preparation pipeline fell from 13,511 in 2011-12 to 8,856 in 2023-24, a 34 per cent decline, while special education enrolment rose by 8,000 students to roughly 188,000. A retention pilot kept more than 95 per cent of participating teachers employed beyond two years; legislators take up budget amendments on 13 January 2027.",
+   "so_what": "Scissors like these resolve not through hiring but through redefinition: expect the inclusion and pull-out boundary, caseload caps and what counts as a service to be rewritten by staffing arithmetic rather than by pedagogy. That is precisely the pressure that pushes families with diagnosed learners toward independent schools, which have generally not costed that demand into their learning-support models.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "EC-Economic",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Virginia Mercury",
+   "source_url": "https://virginiamercury.com/2026/12/01/virginia-reports-755-special-education-teacher-vacancies-as-staffing-shortage-persists/",
+   "source_date": "2026-12-01",
+   "source_type": "news",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "school-envelopes-barely-block-wildfire-smoke",
+   "title": "School buildings barely filter wildfire smoke, undercutting shelter-in-place",
+   "type": "signal",
+   "summary": "A Nature Portfolio paper published 19 November 2026 tracked paired indoor and outdoor PM2.5 sensors in five New York Capital Region K-12 schools from September 2024 to December 2025. Infiltration factors during wildfire-smoke periods were 0.69 to 0.95, only 0.02 to 0.11 higher than clean-air baselines, meaning building envelopes provided almost no additional protection when it mattered; mean indoor PM2.5 rose 2.72-fold on smoke days, from 3.71 to 10.09 micrograms per cubic metre. Modelled addition of 1.0 per hour of particle loss, equivalent to portable filtration, cut simulated indoor PM2.5 by 67.8 to 86.3 per cent.",
+   "so_what": "The default keep-students-indoors smoke protocol is close to a placebo in a typical school envelope, so schools are legally and reputationally exposed for a policy they believe is protective. The fix is consumable filtration on a replacement budget, which is an operating line item rather than a capital bond, and therefore invisible to the facilities planning cycle where air quality is normally discussed.",
+   "likelihood": "actual",
+   "episteme": [
+    "I-Environmental",
+    "E-Educational",
+    "P-Political",
+    "EC-Economic"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "Nature Portfolio (via PubMed Central)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785049",
+   "source_date": "2026-11-19",
+   "source_type": "journal",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "teachers-systematically-overrate-student-civic-voice",
+   "title": "Teachers overrate student civic voice by roughly double",
+   "type": "signal",
+   "summary": "YouthTruth's 'The Civic Gap', posted 20 November 2026 from 2025-26 surveys of nearly 140,000 middle and high school students and 10,000 teachers, found 26 per cent of students say they have a say in how their school is run against 49 per cent of teachers who believe students do. Only about one in three students report strong civic participation opportunities against more than half of teachers; 15 per cent of students say they join activities to be part of something bigger against 31 per cent of teachers who assume so. Separately, 90 per cent of district leaders say their schools teach civics but only 13 per cent require experiential civic learning.",
+   "so_what": "The binding constraint on civic education is not curriculum but a perception gap in which adults are measuring their own intentions, so civics investment keeps landing on content while the agency students actually experience stays flat. A school serious about civic outcomes should track the student-teacher delta itself as a metric rather than adding another course.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "P-Political"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "YouthTruth",
+   "source_url": "https://youthtruth.org/resources/the-civic-gap/",
+   "source_date": "2026-11-20",
+   "source_type": "report",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "dmd-newborn-screening-benefit-unproven-no-committee",
+   "title": "Duchenne screening evidence lands with no federal committee to receive it",
+   "type": "signal",
+   "summary": "A federally funded evidence review by Kemper et al. in Pediatrics, covered on 4 December 2026, concludes that the benefit of newborn screening for Duchenne muscular dystrophy remains uncertain: four gene-therapy trials in 134 boys showed no meaningful difference on the primary outcome, exon-skipping applies to only 27 per cent of patients, and a Welsh programme of 343,170 boys achieved 81.2 per cent sensitivity with 13 false negatives. The review was prepared for the now-disbanded Advisory Committee on Heritable Disorders in Newborns and Children, so there is no federal body to act on it and screening decisions devolve to states.",
+   "so_what": "Schools rather than clinics will absorb a growing cohort of presymptomatic patients-in-waiting, children carrying a serious genetic label with no proven early treatment, which turns eligibility, physical education participation and disclosure into decisions made on a state-by-state patchwork with no national evidence authority standing behind them. A school's standard of care now depends on which side of a state line a family was born.",
+   "likelihood": "probable",
+   "episteme": [
+    "ME-Moral/Ethical",
+    "P-Political",
+    "E-Educational",
+    "S-Social"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Biotechnology",
+   "source_name": "Contemporary Pediatrics",
+   "source_url": "https://www.contemporarypediatrics.com/view/evidence-review-finds-benefit-of-dmd-newborn-screening-uncertain",
+   "source_date": "2026-12-04",
+   "source_type": "news",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "desktop-3d-printer-crosses-under-200",
+   "title": "Desktop 3D printers cross below $200",
+   "type": "signal",
+   "summary": "3D Printing Industry reported on 4 December 2026 that Bambu Lab's year-end sale, running 1 December 2026 to 5 January 2027, puts desktop 3D printers at $199 in the US, CA$259, 179 euros, 139 pounds and AU$319, with US bundles at $219 for the A1 mini, $399 for the A1 Combo, $559 for the A2L Combo and $689 for the P2S Combo. A classroom-capable FDM printer now costs less than a managed Chromebook and less than a single textbook adoption per seat.",
+   "so_what": "Once a printer costs less than the device a student already carries, the binding constraint on school fabrication stops being capital and becomes consumables, technician hours, ventilation and assessment design, so schools will acquire more fabrication capacity than they can supervise. Printing migrates from the supervised makerspace to the classroom corner and the bedroom, where what gets printed is no longer curated.",
+   "likelihood": "actual",
+   "episteme": [
+    "T-Technological",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Robotics & Fabrication",
+   "source_name": "3D Printing Industry",
+   "source_url": "https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708/",
+   "source_date": "2026-12-04",
+   "source_type": "news",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "humanoids-priced-at-luxury-car-margins",
+   "title": "Humanoids priced at car money, luxury margins",
+   "type": "signal",
+   "summary": "On 3 December 2026 XPeng chairman He Xiaopeng said the company's humanoid robots will be priced above RMB 300,000, about $44,740, in China, with gross margins of around 50 per cent. Per XPeng's 25 November AI Day plan, the IRON humanoid begins hardware mass production in January 2027, starts retail-store internships in the first quarter of 2027 and launches in the second, with roughly 98 per cent of units going to external commercial partners rather than consumers.",
+   "so_what": "A $45,000 unit at 50 per cent margin means schools will never buy a humanoid outright; they will meet them as rented, serviced labour in facilities, catering and reception. The relevant career-and-technical competency therefore becomes fleet supervision, downtime triage and vendor contract literacy rather than the build-and-program robotics that current courses teach.",
+   "likelihood": "probable",
+   "episteme": [
+    "T-Technological",
+    "EC-Economic",
+    "S-Social"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Robotics & Fabrication",
+   "source_name": "CnEVPost",
+   "source_url": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740",
+   "source_date": "2026-12-03",
+   "source_type": "news",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "ofqual-targets-wearables-and-english-history-nea",
+   "title": "Ofqual moves on wearables first, coursework second",
+   "type": "signal",
+   "summary": "In an 18 November 2026 letter to all awarding organisations, Ofqual Chief Regulator Sir Ian Bauckham required exam boards to have centre staff and invigilators trained to detect and respond to misuse of wearable technology in time for the summer 2027 series, with written responses due by 30 November 2026. The same letter flags forthcoming non-exam assessment reform proposals aimed first at A Level history and the three A Level English qualifications, inviting board views before any formal consultation.",
+   "so_what": "The integrity frontier is shifting from whether AI wrote this to what is on the candidate's body, pushing a new invigilation training and hardware-detection cost onto schools within eighteen months. Naming history and English A Levels first also puts the essay-and-coursework subjects independent schools use as scholarship shop-windows at the front of the redesign queue.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "P-Political",
+    "T-Technological",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Ofqual / GOV.UK",
+   "source_url": "https://www.gov.uk/government/publications/letter-to-awarding-organisations-about-misuse-of-ai-and-wearable-technology/letter-to-awarding-organisations-about-artificial-intelligence-in-non-exam-assessments-and-misuse-of-wearable-technology",
+   "source_date": "2026-11-18",
+   "source_type": "policy",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "parent-presence-flips-childs-brain-response-to-ai",
+   "title": "An adult in the room flips children's AI brain response",
+   "type": "signal",
+   "summary": "A University of Denver, CU Boulder and Ewha Womans University fNIRS study posted to arXiv on 2 December 2026 had 23 children aged 5-6, with 18 retained for imaging, do collaborative storytelling with a GPT-4-based red panda chatbot alone, with a parent, and with both. Children attributed mental states to parents more than to the AI (p = .001, partial eta-squared = .42) but still rated the AI highly on perceptive ability (mean 4.00 of 5) and knowing (4.44 of 5). Crucially, the correlation between perceiving the AI as aware and right dorsomedial prefrontal activation was r = 0.68 when the child was alone with the AI and r = -0.66 when a parent was co-present.",
+   "so_what": "If adult co-presence inverts rather than merely dampens the mentalising response, then supervised AI use is a neurologically different activity from solo use rather than a safer dose of it, which argues for early-years and lower-school AI policy written around who else is at the table rather than around minutes of screen time. It also means a school cannot infer anything about home AI use from what it observes in a classroom.",
+   "likelihood": "plausible",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "T-Technological",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "AI & Cognition",
+   "source_name": "arXiv (Kim, Chin, Xie, Brady, Yeh, Yang)",
+   "source_url": "https://www.arxiv.org/pdf/2512.02179v2",
+   "source_date": "2026-12-02",
+   "source_type": "study",
+   "first_seen": "2026-12-04",
+   "sightings": 1
+  },
+  {
+   "id": "deped-cuts-teacher-observation-to-one",
+   "title": "Manila halves teacher observation and bans the evidence theatre",
+   "type": "signal",
+   "summary": "On 1 December 2026 the Philippine Department of Education issued a memorandum cutting required graded classroom observations for public school teachers from two, under Department Memorandum No. 089 s.2025, to one full-period observation in the second or third term of school year 2026-2027. It also bars specially prepared demonstration lessons, minimum coaching or check-in quotas, and any requirement to reprint, reformat, bind or repackage documents solely for evaluation: existing records from normal duties must serve as evidence, and Learning Action Cell sessions, Lesson Study and mentoring may not be scored.",
+   "so_what": "This is a national system deciding that appraisal evidence must be a by-product of ordinary teaching rather than a separate artefact, which is a cheap and copyable workload lever for any school whose staff spend evenings manufacturing folders. It is also a live test of whether decoupling coaching from grading actually makes coaching honest, which is the question behind every instructional-growth model that quietly doubles as an evaluation instrument.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "P-Political",
+    "EC-Economic",
+    "S-Social"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Daily Tribune (Philippines)",
+   "source_url": "https://tribune.net.ph/2026/12/01/deped-limits-teacher-evaluations-to-one-classroom-observation-bars-extra-paperwork",
+   "source_date": "2026-12-01",
+   "source_type": "news",
+   "first_seen": "2026-12-04",
+   "sightings": 1
   }
  ],
  "critical_uncertainties": [
@@ -15327,7 +15643,8 @@
     "Whether attempt-gating — requiring an independent attempt before help is released — reproduces the null harm result outside a proof-based mathematics course, and in school-age samples",
     "Whether interaction architecture, rather than exposure time or access, becomes the variable that research, procurement and school policy actually regulate",
     "Whether other high-stakes professions follow clinicians in formalizing AI-free practice blocks",
-    "Longitudinal data on whether AI-native cohorts underperform on unaided tasks at 3+ years"
+    "Longitudinal data on whether AI-native cohorts underperform on unaided tasks at 3+ years",
+    "Whether adult co-presence - not exposure time, not access, not model choice - becomes the variable that early-years and lower-school AI policy actually regulates, and whether the co-presence sign reversal replicates beyond 18 children and one storytelling task"
    ],
    "signals": [
     "generated-teaching-materials-78-percent-more-alike",
@@ -15404,11 +15721,13 @@
     "human-deference-index-trust-calibration-collapse",
     "pisa-2025-keystroke-level-ai-provenance",
     "instructor-designed-ai-beats-the-platform-19-university-rct",
-    "faculty-written-llm-proof-questions-answered-at-85-percent"
+    "faculty-written-llm-proof-questions-answered-at-85-percent",
+    "parent-presence-flips-childs-brain-response-to-ai",
+    "chatbots-raise-peer-help-not-professional-help"
    ],
    "first_identified": "2026-08-13",
-   "last_revised": "2026-10-28",
-   "status_note": "Carried forward unrevised; poles and watch indicators stand and no indicator fired in fourteen days. The one genuinely new item comes from the demand side rather than the laboratory, and it is awkward for everyone. Gallup and Lumina asked 2,500 US hiring decision-makers which skills matter in a new hire: ability to use AI tools finished last of eight at 30 per cent, behind communication at 83, civil discourse at 69, critical thinking at 68 and adaptability at 65, and reaching only 46 per cent even inside the information sector. Employers are not asking schools for AI fluency; they are asking for the dispositions this uncertainty suspects AI use erodes, and 48 per cent say critical thinking is already hard to find in entry-level hires. That does not resolve the amplification-versus-deskilling question, but it removes one of the comfortable exits from it - the hope that whatever AI costs a student in formation is repaid in market value for the skill itself. It is an opt-in employer panel with no published margin of error, so treat the levels loosely and the ranking seriously. Two existing items re-surfaced independently this scan and are strengthening rather than new: the 19-university instructor-designed-AI RCT, and the Technion finding that six-year-olds do not recruit control networks while talking to a chatbot. The interaction-architecture indicator remains the closest to firing."
+   "last_revised": "2026-12-04",
+   "status_note": "Revised - one watch indicator added. The interaction-architecture indicator, flagged as closest to firing for several scans, has now been given a social rather than a software form. An fNIRS study posted to arXiv on 2 December by Denver, CU Boulder and Ewha Womans (23 children aged 5-6, 18 retained for imaging) ran collaborative storytelling with a GPT-4 red panda chatbot in three conditions: child alone with the AI, child with a parent, and both. Children attributed mental states to the parent well above the AI (p = .001, partial eta-squared = .42) yet still rated the AI 4.00/5 on perceptive ability and 4.44/5 on knowing. The result that matters is the sign change: the correlation between perceiving the AI as aware and right dmPFC activation was r = 0.68 with the child alone and r = -0.66 with a parent co-present. If that holds, supervised AI use is not a smaller dose of solo AI use but a different cognitive event, which would make who else is at the table a regulable variable in a way minutes of exposure never was. It is 18 children and one task; it does not move the poles. Separately, JAMA Network Open (1,500 weighted US 18-24s, fielded May-June 2026) found past-30-day AI mental-health chatbot use associated with more help-seeking from friends (aOR 1.50) and family (aOR 1.63) but none at all from professionals (aOR 1.01) - another instance of the conditional-amplification pole, where the tool multiplies an existing disposition toward connection rather than creating one. Daily users, at 3.6 per cent, showed no association with informal help-seeking of any kind."
   },
   {
    "id": "cu-evidence",
@@ -15561,11 +15880,14 @@
     "illinois-screening-mandate-meets-predictive-value-problem",
     "goal-management-training-adhd-null-multicenter-rct",
     "outcomes-contract-badge-for-edtech-vendors",
-    "uc-weighs-state-accountability-test-as-admissions-instrument"
+    "uc-weighs-state-accountability-test-as-admissions-instrument",
+    "school-admin-records-fail-mental-health-prediction",
+    "teachers-systematically-overrate-student-civic-voice",
+    "deped-cuts-teacher-observation-to-one"
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-12-02",
-   "status_note": "Revised - one watch indicator added. The poles hold, but this uncertainty has so far tracked instruments degrading from unrelated directions: consent rules, fraudulent panels, grading floors, detectors that do not work. GAO-27-109041, released 1 December, is the first case of an instrument being removed outright rather than decaying. The Institute of Education Sciences was cut from 192 staff to 22 in the March 2025 RIF, with over 100 contracts terminated without consulting the Acting Director, and neither Education nor IES could produce any documentation or analysis supporting the figure of 20 staff that court filings say the department settled on. Rebuilding has reached roughly nine rehires and twelve posted vacancies, with no strategic vision and no workforce plan, and GAO's own recommendations run to end-2027. For the next two school years there is no federal referee of what works, which means the evidence standard a school operates to becomes an explicit procurement choice - and the party best positioned to supply the missing adjudication is the vendor being adjudicated. Separately, the Nature Human Behaviour exchange on whether attentional rhythms can be distinguished from aperiodic structure at all closed after four years in clarification rather than resolution, which matters because that literature underwrites the attention analytics now being sold into classrooms. The added indicator asks what fills the IES vacuum."
+   "status_note": "Carried forward unrevised two days after revision; the poles and the nine watch indicators stand. The scan produced the cleanest hostile evidence yet for pole A's premise, from a direction the uncertainty had not covered: not an instrument degrading, but an instrument that never worked. Ferdinand, Rimfeld et al. linked National Pupil Database and Ofsted records to psychopathology at ages 7, 12, 16 and 21 across 6,398 Twins Early Development Study participants; raw administrative measures explained 0.3-3.9 per cent of variance, and after adjusting for polygenic scores, family SES and age-7 mental health that fell to 0.3-0.4 per cent cross-sectionally. Against students' own perceived school environment, which explained R-squared 0.13-0.21, the administrative records added 0.01-0.02. The early-warning dashboard built on attendance flags and inspection grades is mining almost nothing, while the periodic climate survey a school treats as soft PR carries the predictive weight. YouthTruth's civic survey (about 140,000 students, 10,000 teachers, 2025-26) supplies the matching governance problem: 26 per cent of students say they have a say in how their school is run against 49 per cent of teachers who believe they do. Where adults and students are both asked, the adult number is roughly double. No indicator fired; the teacher-judgment indicator now needs a companion question about whose perception is being measured."
   },
   {
    "id": "cu-credential",
@@ -15696,11 +16018,13 @@
     "graduate-job-search-speed-advantage-erased",
     "workers-miscalibrated-about-their-own-job-odds",
     "uc-weighs-state-accountability-test-as-admissions-instrument",
-    "outcomes-contract-badge-for-edtech-vendors"
+    "outcomes-contract-badge-for-edtech-vendors",
+    "experienced-workers-crowd-the-entry-rung",
+    "stayer-multiplier-prices-stem-masters-down"
    ],
    "first_identified": "2026-08-13",
    "last_revised": "2026-11-05",
-   "status_note": "Carried forward unrevised; poles stand and no watch indicator fired, but both poles drew evidence on the same day, which is the useful part. For pole A, Gallup and Lumina find 48 per cent of 2,500 US hiring decision-makers expect AI to make college degrees more important over five years against 26 per cent who expect less, and 34 per cent say AI has increased entry-level hiring against 23 per cent who say it decreased it. That is close to the inverse of the public, where 46 per cent of US adults said in June that AI would devalue the degree - so employer belief and household belief are now moving in opposite directions, and the tuition decision is being made on the household's reading. For pole B, the Higher Learning Commission announced on 20 November an institution-level Endorsement covering a college's entire non-credit portfolio, with applications opening in March and the first award expected in early summer 2027. That is a second quality-assurance regime standing up alongside accreditation rather than inside it, which is what repricing looks like structurally rather than rhetorically. The watch indicator on employers formally dropping degree requirements now has a counterweight: employers saying the opposite out loud."
+   "status_note": "Carried forward unrevised - but a watch indicator fired cleanly, the first to do so on this uncertainty since 5 November. The indicator asked whether degree-holders keep crowding downward into sub-degree and school-leaver roles. Indeed Hiring Lab and Glassdoor (18 November) report that as of May 2026 almost half of all applications from workers with ten or more years of experience went to entry-level postings, while senior-level postings rose 19.2 per cent since January 2025 and entry-level's share of postings fell from about 49 per cent in late 2023 to 45.3 per cent. Underemployment one year after graduation reached 50.4 per cent for the class of 2025 against just under 40 per cent for most of the prior decade. This is not the AI-displacement story and not the rate-hike story; it is a queueing story, in which the rung still exists but is occupied from above. The second half of the indicator - whether employers begin screening the experienced out of those roles as overqualified - has not fired. A second item cuts at the pathway rather than the credential: NBER working paper 36014 (Borjas, 16 November) estimates natives holding master's degrees in computing or electrical and computer engineering earn 15-16 per cent less under high-skill temporary visa flows, against 3.3 per cent for science and engineering degree-holders generally. It is one identification strategy and contested terrain, so treat the magnitude loosely; the direction is awkward for the advice schools give most confidently."
   },
   {
    "id": "cu-liability",
@@ -15816,11 +16140,13 @@
     "domestic-humanoid-insurance-invents-safe-shutdown-peril",
     "goal-management-training-adhd-null-multicenter-rct",
     "illinois-screening-mandate-meets-predictive-value-problem",
-    "west-virginia-cannot-count-its-microschools"
+    "west-virginia-cannot-count-its-microschools",
+    "dmd-newborn-screening-benefit-unproven-no-committee",
+    "special-education-pipeline-halves-as-demand-grows"
    ],
    "first_identified": "2026-09-02",
    "last_revised": "2026-11-16",
-   "status_note": "Carried forward unrevised, but with a note that the poles may be incomplete rather than wrong. Both poles assume a duty that can be discharged - either documented duty governs practice, or it is absorbed as overhead. Washington has produced a duty that cannot be discharged at any level of diligence. From 3 December, K-12 girls' teams must hold a physician-signed attestation of sex assigned at birth under Initiative 638; the Washington State Medical Association said on 17 November that the statute admits only reproductive anatomy, genetic makeup or endogenous testosterone as evidence, none of which is medically necessary, and that signing is therefore unethical. The school is the collection point for a document the credentialing profession has said it will not write, and private testing runs $80 to $1,000. One state, one statute, with an injunction pending, so this is not yet movement - but if a second instance appears the framing needs a third pole for undischargeable duty. Two further items reinforce without shifting: NSTM-6 attributes up to five years of federal-funding ineligibility to the institution rather than the researcher for nucleic-acid synthesis sourcing, and a VR paradigm validated on 430 children aged 8-16 produces measurable peer exclusion on demand, with no review category that obviously fits it."
+   "status_note": "Carried forward unrevised; the note from 16 November about the poles possibly being incomplete still stands and nothing this scan resolves it. Two items sit inside the question without moving it. A federally funded evidence review by Kemper et al. in Pediatrics concludes that the benefit of newborn screening for Duchenne muscular dystrophy is uncertain - four gene-therapy trials in 134 boys showed no meaningful difference on the primary outcome, exon-skipping applies to 27 per cent of patients, and a Welsh programme of 343,170 boys achieved 81.2 per cent sensitivity with 13 false negatives - and it was prepared for the now-disbanded Advisory Committee on Heritable Disorders in Newborns and Children, so there is no federal body to receive it and the decision devolves to states. Schools, not clinics, hold the resulting cohort of presymptomatic children with a serious label and no proven early treatment, under a standard of care that now varies by state line. Separately, Virginia reported 755 special education teacher vacancies on 1 December against a preparation pipeline down 34 per cent since 2011-12 and enrolment up 8,000; a duty that cannot be staffed is discharged by redefinition, which is the same shape as the Washington attestation problem noted last month. No indicator fired."
   },
   {
    "id": "cu-boundary",
@@ -15910,11 +16236,12 @@
     "openxr-spatial-containers-ratified",
     "pediatric-hybrid-bci-vr-wheelchair-attrition",
     "gdc-xr-development-share-falls-to-three-percent",
-    "domestic-humanoid-insurance-invents-safe-shutdown-peril"
+    "domestic-humanoid-insurance-invents-safe-shutdown-peril",
+    "ofqual-targets-wearables-and-english-history-nea"
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-11-07",
-   "status_note": "Re-confirmed; no new evidence either way in 25 days, and no watch indicator fired. The only item touching it this scan arrives from an unexpected direction: a conversational VR paradigm, validated across 430 children aged 8-16 in Italian mainstream schools, reliably induces perceived peer exclusion, with an AI-supported inclusion variant lowering it again. That is equipment reaching past performance and into the student's social state, which the current poles - drawn around assessment integrity and accommodation - do not really contemplate. It is one paper and it does not move the question, but it is worth recording that the boundary may end up being contested over affect rather than over cheating. The quiet continues otherwise: consumer neural hardware has not reached a school-payable price with a documented educational use case, and no disability-discrimination claim over a blanket wearable ban has surfaced."
+   "status_note": "Carried forward unrevised - but a watch indicator fired, and precisely as written. The indicator asked whether an accreditor, examination board or athletics association would write personal AR or neural hardware explicitly into its own rules rather than defer to schools. On 18 November Ofqual's Chief Regulator wrote to all awarding organisations in England requiring centre staff and invigilators to be trained to detect and respond to misuse of wearable technology in time for the summer 2027 series, with written responses due by 30 November. The regulator moved on what is worn before it moved on what is written: the same letter only flags forthcoming non-exam assessment reform proposals, aimed first at A Level history and the three A Level English qualifications, and invites board views before any formal consultation. That ordering is the finding. Note what the letter does not do - it creates a detection duty, not a possession rule, and says nothing about accommodation, so the disability-discrimination indicator remains unfired and arguably moves closer. The prescription-dispensing indicator is untouched."
   }
  ],
  "verification": {
@@ -15924,6 +16251,54 @@
   "note": "Every source URL was fetched and checked against its claim; dates and figures corrected where the source disagreed."
  },
  "scenarios": [
+  {
+   "id": "sc-2026-12-04-attempt-log",
+   "date": "2026-12-04",
+   "title": "Attempt Log",
+   "year": 2033,
+   "axis": "Documented duty becomes the governor of school practice, at the same moment AI turns out to multiply the disposition a student already had rather than level the field between students.",
+   "based_on": [
+    {
+     "id": "cu-liability",
+     "title": "Does institutional liability become the real governor of what schools may do?",
+     "pole": "Liability as governor - documented duty sets the boundary of practice; policy, retention schedules and counsel shape what teachers write down, what schools screen for, and what technology can be adopted."
+    },
+    {
+     "id": "cu-ai-capability",
+     "title": "Does routine AI use build human capability or quietly dissolve it?",
+     "pole": "Conditional amplification - AI multiplies the disposition a student already has; those who interrogate a wrong answer pull away, those who click past it gain nothing."
+    }
+   ],
+   "premise": "By 2033 the amplification question has an answer nobody wanted: AI multiplies what a student already brought. Two cohorts of longitudinal data show the gap between students who argue with a wrong answer and students who accept it widening by about a third of a standard deviation a year, and the variable that predicts which group a child lands in is not income, not device access, and not instruction. Meanwhile the documentation duty has closed around schools from the insurance side. After a 2030 Georgia appellate decision extended negligence-per-se reasoning from mandated reporting to statutory duties of academic support, carriers began pricing pastoral-record practice directly, and independent schools in Atlanta now retain every model call made on school accounts for seven years. The two forces met in an artefact nobody designed: the attempt log, a per-student record of how many times a child pushed back before accepting an answer. It is the most predictive instrument any school has ever held, and it is discoverable.",
+   "personas": [
+    {
+     "role": "Student",
+     "name": "Dominique Asare, Grade 11",
+     "vignette": "Wednesday, third period, the Glenn building. Dominique's chemistry tutor returns a wrong equilibrium constant and she catches it, types why, gets the correction. Her challenge rate ticks up. She knows it ticks up because Mr. Osei showed the class the dashboard in September, meaning well. Now she sometimes argues with answers she knows are right, to be safe. Her friend Priya stopped using the school account entirely and works on her mother's laptop, where nothing is counted and nothing is kept. Dominique cannot decide which of them is cheating, and there is no one at school she can ask without it being written down."
+    },
+    {
+     "role": "Teacher",
+     "name": "Kwame Osei, Upper School Chemistry",
+     "vignette": "He has twenty-two juniors and a flag on four of them: sustained low challenge rate, eleven weeks. The protocol is clear. He logs the observation, which starts a clock; he has ten school days to document an intervention or explain the gap in writing. Kwame believes two of the four are fine, just quiet in a way the instrument cannot see. He writes them up anyway, because the one time he used his judgment and left a name off, counsel asked him in a deposition why a trained teacher had declined to record a known indicator. He could not answer it then either."
+    },
+    {
+     "role": "Parent",
+     "name": "Rebecca Lindqvist",
+     "vignette": "Tuesday evening, kitchen table, the portal open. Her son's attempt log is there beside his grades, because after the 2031 transparency settlement families have a right to see what the school holds. Caleb's grades are fine. His challenge rate is in the eighteenth percentile and has been since February. She has read enough to know what that predicts. She pays fifty-one thousand a year for a school that promised to form him, and it has handed her a number instead, along with a letter noting that the school has discharged its duty to inform. She does not know what she is supposed to do on Wednesday morning."
+    },
+    {
+     "role": "Administrator",
+     "name": "Angela Ruiz-Travers, Head of Upper School",
+     "vignette": "The carrier's underwriter wants the retention schedule shortened to three years; the school's own research lead wants it lengthened to twelve, because the longitudinal value only appears at that range. Angela has to choose by Friday. Shortening costs the school the only instrument that has ever told it something true about formation. Lengthening costs about nine thousand a year in premium and creates nine more years of discoverable record on every child who ever sat in Glenn. She has drafted both memos. The one she believes in is the one she cannot defend to the board in a sentence."
+    }
+   ],
+   "tension": "The school finally has what it always said it wanted: a measure of disposition rather than performance, longitudinal, cheap, and genuinely predictive. It arrived welded to a duty. Because the measure is good, ignoring it is negligence; because it is a record, acting on it is a filing; and because students know it exists, the behaviour it measures starts performing for it, which is the one failure mode nobody can detect from inside the data. Teacher judgment, the thing that used to absorb the ambiguity, has been converted into a liability surface - Kwame's instinct about his two quiet students is now a thing he must explain rather than a thing he may exercise. And the families best placed to opt out, like Priya's, simply do, which means the instrument is sharpest precisely on the students with the fewest alternatives. The school is not wrong to keep the log. It is just no longer able to be gentle with it.",
+   "provocations": [
+    "If Mount Vernon held a measure that genuinely predicted which students were forming and which were coasting, would it want that measure to be discoverable - and is there any version of holding it that is not?",
+    "Kwame's two quiet students: do you want a system in which a teacher may override the instrument without writing down why, knowing that the same latitude protects the teacher who is simply not paying attention?",
+    "If the families most able to work outside the logged account are the ones who do, is the school measuring its students or only the students who cannot afford to leave the room - and at what opt-out rate would you shut the instrument off?"
+   ]
+  },
   {
    "id": "sc-2026-12-02-challenge-rate",
    "date": "2026-12-02",
