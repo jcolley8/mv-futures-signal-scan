@@ -2,8 +2,8 @@
  "dashboard": "MV Futures Signal Scan",
  "owner": "Jared Colley, Chief Innovation Officer, Mount Vernon School & MV Ventures",
  "created": "2026-08-13",
- "last_updated": "2026-12-08",
- "scan_count": 52,
+ "last_updated": "2026-12-10",
+ "scan_count": 53,
  "cadence": "Daily, 12:00 PM ET",
  "memory_model": "cumulative",
  "signals": [
@@ -1782,7 +1782,7 @@
    "source_date": "2026-08-19",
    "source_type": "report",
    "first_seen": "2026-08-24",
-   "sightings": 2,
+   "sightings": 3,
    "revised_on": [
     "2026-09-09"
    ]
@@ -4397,7 +4397,7 @@
    "source_date": "2026-08-26",
    "source_type": "data",
    "first_seen": "2026-09-07",
-   "sightings": 1,
+   "sightings": 2,
    "revised_on": [
     "2026-09-09"
    ]
@@ -12220,7 +12220,7 @@
    "source_date": "2026-10-20",
    "source_type": "data",
    "first_seen": "2026-10-25",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "unc-retires-ai-essay-score-as-applicant-ai-flattens-it",
@@ -12735,7 +12735,7 @@
    "source_date": "2026-10-01",
    "source_type": "news",
    "first_seen": "2026-10-27",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "oecd-graduate-level-student-flows-reroute",
@@ -15264,7 +15264,7 @@
    "source_date": "2026-11-05",
    "source_type": "policy",
    "first_seen": "2026-12-02",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "vr-peer-exclusion-paradigm-430-schoolchildren",
@@ -15401,7 +15401,7 @@
    "source_date": "2026-11-18",
    "source_type": "report",
    "first_seen": "2026-12-04",
-   "sightings": 2
+   "sightings": 3
   },
   {
    "id": "stayer-multiplier-prices-stem-masters-down",
@@ -15921,6 +15921,274 @@
    "source_type": "policy",
    "first_seen": "2026-12-08",
    "sightings": 1
+  },
+  {
+   "id": "england-trades-spelling-test-for-oracy-judgement",
+   "title": "England moves to drop the Year 6 spelling test and assess speaking instead",
+   "type": "signal",
+   "summary": "On 30 November 2026 the DfE opened a consultation on making the separate Year 6 grammar, punctuation and spelling test non-statutory from 2027/28, replacing it with a strengthened writing assessment. In its place comes a new Year 6 teacher assessment of oracy, judging a pupil's ability to express ideas, listen and communicate from work gathered across the year and explicitly 'rather than a new sit-down test', plus a new Year 8 reading fluency test, with Ofqual separately examining a stronger role for speaking in GCSE English. The refreshed curriculum publishes summer 2027 and is first taught September 2028.",
+   "so_what": "The one performance a chatbot cannot ghostwrite is a child talking in a room, and England is quietly shifting national assessment weight onto exactly that — but by routing it through year-long teacher judgement rather than a test, it moves the integrity burden from invigilation to professional trust, creating a high-stakes measure that cannot be standardised, moderated cheaply, or appealed.",
+   "likelihood": "probable",
+   "episteme": [
+    "E-Educational",
+    "P-Political",
+    "S-Social"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "GOV.UK — Department for Education",
+   "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+   "source_date": "2026-11-30",
+   "source_type": "policy",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "fifty-education-groups-ask-google-for-a-search-off-switch",
+   "title": "Fifty-plus education groups ask Google for a Search that schools can strip of AI Overviews",
+   "type": "signal",
+   "summary": "On 10 December 2026 a coalition of more than 50 organisations — superintendents, teachers' unions, parent groups and edtech associations, led by ISTE — sent Google a letter asking it to let districts disable AI Overviews in Search while still using Search, pause further changes to its education tools, and hold listening sessions with educators. The letter follows a Common Sense Media petition with over 36,000 signatures, a petition from more than 500 Google employees seeking Search without AI Overviews, Chicago protests on 11 November, and a parent lawsuit filed 1 December over how deeply Gemini is embedded in education platforms. ISTE CEO Richard Culatta said Google had 'eroded the trust of the education community'.",
+   "so_what": "The ask is not 'ban AI' but 'give us a toggle' — which concedes that a district's most consequential pedagogical decision is now a vendor default it cannot edit, and that curriculum authority has migrated from the board room to a product roadmap no school signed.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "ME-Moral/Ethical",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Chalkbeat",
+   "source_url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+   "source_date": "2026-12-10",
+   "source_type": "news",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "mainstreaming-shows-up-as-exit-not-as-test-scores",
+   "title": "Inclusion's measured cost turns out to be the families who leave, not the classroom they left",
+   "type": "signal",
+   "summary": "A Danish administrative-data study posted as EdWorkingPaper 26-1653 on 23 November 2026 (Caron, Haverford; Eriksen and Johansen, University of Copenhagen) uses a difference-in-differences design to track what happens when a disabled student is mainstreamed into a general education classroom. Peers become 11% more likely to switch schools in that year. Among peers who never switch, the authors find little evidence of harm to attendance, test scores or social tensions; the negative effects concentrate entirely among switchers, and both reduced-form and structural analyses point to the disruption of switching itself as a plausible driver.",
+   "so_what": "Every district's inclusion evidence is quietly laundered by exit — the children who would have shown the cost are gone from the data before it is collected — and the receiving schools, independent ones included, are absorbing a transfer-disruption penalty they will misread as the child's disability, the old school's weakness, or a bad fit.",
+   "likelihood": "probable",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "EC-Economic"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Education",
+   "source_name": "Annenberg Institute at Brown University (EdWorkingPapers)",
+   "source_url": "https://edworkingpapers.com/ai26-1653",
+   "source_date": "2026-11-23",
+   "source_type": "study",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "standalone-digital-programs-beat-teachers-when-the-vendor-pays",
+   "title": "Software that teaches without a teacher posts g = 0.47 — and larger when the vendor funded the study",
+   "type": "signal",
+   "summary": "A meta-analysis of 68 randomised controlled trials (147 effect sizes) of standalone digital learning programs in PreK-12 maths and science, posted 12 November 2026 as EdWorkingPaper 26-1646 by Zhang, Michaelson, Middlebrook, Sahni and Bills (AIR, Denver Public Schools, J-PAL), finds students using programs that teach them on their own outperform traditional in-person instruction by g = 0.47 (95% CI 0.35-0.60), robust to sensitivity analysis with no evidence of selective reporting. Effects were larger with personalised feedback, larger in low- and middle-income countries, and — reported as a moderator alongside the others — larger in studies with a declared conflict of interest.",
+   "so_what": "A substitution-grade effect size on programs that replace rather than supplement the teacher changes the staffing question from 'can we afford another section' to 'what is the teacher uniquely for', while the conflict-of-interest moderator sitting in the same results table means procurement cannot read the headline number without also reading who paid for each trial.",
+   "likelihood": "probable",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "EC-Economic",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Education",
+   "source_name": "Annenberg Institute at Brown University (EdWorkingPapers)",
+   "source_url": "https://edworkingpapers.com/ai26-1646",
+   "source_date": "2026-11-12",
+   "source_type": "study",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "ai-tutor-sustains-effort-but-not-relief",
+   "title": "Cambridge RCT: the AI tutor kept students working; the human tutor made the work feel easier",
+   "type": "signal",
+   "summary": "A University of Cambridge experiment (Megan Ennion and Ros McLellan, Faculty of Education, published in the British Journal of Educational Technology and released 30 November 2026) randomly assigned 149 sixth-form students aged 16-18 at an English college to a human tutor, Khanmigo Lite, or an AI-disabled search engine, across two 20-minute rounds of above-A-Level maths. Neither tutor gave direct answers. Perceived difficulty fell 0.39 points between rounds with the human tutor versus 0.16 with the AI and 0.15 with search; post-task stress was reported by 5.8% of the human-tutored group, 19.2% of the AI group and 32% of the search group. The AI group reported significantly more effort and raised its attempt count by about 0.4 questions.",
+   "so_what": "The AI tutor bought persistence by leaving the difficulty fully loaded on the student, which means a school that measures AI tutoring by time-on-task or problems attempted will score it as a success precisely where it is accumulating affective debt — and that debt lands later, as course-dropping and subject avoidance, in a different dataset than the one the pilot reports.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "S-Social"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "AI & Cognition",
+   "source_name": "University of Cambridge",
+   "source_url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier",
+   "source_date": "2026-11-30",
+   "source_type": "study",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "ai-partners-lose-relational-maintenance-not-trust",
+   "title": "When the collaborator is an AI, what disappears is relational maintenance — not trust or performance",
+   "type": "signal",
+   "summary": "A 241-participant between-subjects study from Imperial College London researchers (Zhou, Aloufi, Li, Boyle, Porat and van Zalk, arXiv 2612.08725, submitted 5 December 2026) had people complete the NASA Moon Survival Task with a partner disclosed as either an LLM chatbot or a human. Bayesian analyses supported null effects for trust, perceived closeness, perceived competence, task-relevant collaborative behaviours, performance improvement and subjective collaboration experience. The one significant difference was that participants in the AI condition engaged in markedly less relational maintenance — the social repair and rapport work that holds a working pair together.",
+   "so_what": "If AI partners deliver equivalent task output while suppressing the relational labour around it, then group work — the main place schools claim to teach collaboration — can keep producing identical deliverables while quietly ceasing to teach the thing it exists to teach, and no rubric scoring the product will detect the loss.",
+   "likelihood": "probable",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "T-Technological"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "AI & Cognition",
+   "source_name": "arXiv (Imperial College London)",
+   "source_url": "https://arxiv.org/abs/2612.08725",
+   "source_date": "2026-12-05",
+   "source_type": "study",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "opm-meg-normative-map-ages-one-to-five",
+   "title": "A wearable-scanner map of the one-to-five brain finds development running backwards from the teenage pattern",
+   "type": "signal",
+   "summary": "SickKids (Toronto) announced on 1 December 2026 the first large-scale longitudinal map of functional brain development in children aged one to five, built with optically pumped magnetometer MEG — lightweight sensors in child-sized helmets that tolerate movement. Natalie Rhodes and Margot Taylor's team scanned 111 children (lab dataset over 400 scans), published in Communications Biology. Aperiodic activity increases across ages one to five, the opposite of the decline seen in teens and adults, most sharply in regions tied to social and communication skills; broad infant networks give way to specialised visual and auditory connections.",
+   "so_what": "Child-tolerant scanners plus a normative curve are the two preconditions for population screening, so the practical consequence is that pre-K entry — not kindergarten — becomes the point where a brain-based 'off-curve' flag can be attached to a child, and independent schools admitting at age three will be asked to receive a measurement whose predictive validity nobody has yet established.",
+   "likelihood": "plausible",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Neuroscience & Psychology",
+   "source_name": "The Hospital for Sick Children (SickKids)",
+   "source_url": "https://www.sickkids.ca/en/news/archive/2026/new-study-maps-how-brain-activity-changes-in-the-first-years-of-life/",
+   "source_date": "2026-12-01",
+   "source_type": "study",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "h1b-fee-cut-university-hiring-by-a-third",
+   "title": "H-1B approvals fell 33-41% at Stanford, Princeton, Mayo and UCSF under the $100,000 fee",
+   "type": "signal",
+   "summary": "A National Foundation for American Policy analysis of USCIS data, reported 10 December 2026, finds initial-employment H-1B approvals between FY2025 and FY2026 fell 41% at Stanford, 38% at Princeton, 36% at Mayo Clinic and 33% at UCSF after a $100,000 petition fee took effect in September 2025. The fee was in force roughly nine months before two federal courts struck down the establishing proclamation; a renewing proclamation concedes that only about 700 individuals a year had employers willing to pay it. Denial rates on initial-employment petitions rose to 3.4% from 2.8%, and 20,019 of roughly 32,000 employers with an initial approval had exactly one.",
+   "so_what": "The fee's sharpest bite landed not on outsourcing firms but on the research universities and academic medical centres that are the literal destination in a college-preparatory pitch, thinning the labs, teaching hospitals and graduate cohorts a Mount Vernon family believes it is buying access to — a degradation that shows up in the quality of the endpoint years before any admissions statistic registers it.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Demographics & Migration",
+   "source_name": "Forbes",
+   "source_url": "https://www.forbes.com/sites/stuartanderson/2026/12/10/trump-100000-h-1b-immigration-fee-harmed-top-medical-schools/",
+   "source_date": "2026-12-10",
+   "source_type": "news",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "whole-exome-fetal-sequencing-from-maternal-blood",
+   "title": "A 23,000-gene fetal exome from a maternal blood draw gets a national lab partner",
+   "type": "signal",
+   "summary": "On 10 December 2026 Labcorp announced an exclusive US development and commercialisation partnership with First Genomic Insights for non-invasive fetal sequencing (NIFS), a whole-exome platform that reads roughly 23,000 genes of fetal cell-free DNA from an ordinary maternal blood sample. Current non-invasive prenatal screening reports on a handful of aneuploidies and microdeletions; NIFS moves prenatal screening from counting chromosomes to reading the coding genome. Clinical validation and availability dates were not announced.",
+   "so_what": "If a near-complete fetal exome becomes a routine blood draw rather than an amniocentesis decision, the first cohort of children carrying a pre-birth genomic risk dossier reaches kindergarten in roughly five years, and parents will arrive at intake with predictive claims about dyslexia, ADHD or intellectual disability before a teacher has observed anything — inverting a referral pipeline built entirely on observed classroom behaviour.",
+   "likelihood": "probable",
+   "episteme": [
+    "T-Technological",
+    "ME-Moral/Ethical",
+    "S-Social",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Biotechnology",
+   "source_name": "Labcorp Investor Relations",
+   "source_url": "https://ir.labcorp.com/news-releases/news-release-details/labcorp-and-first-genomic-insights-collaborate-bring-next",
+   "source_date": "2026-12-10",
+   "source_type": "news",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "louisiana-enrollment-loss-concentrates-on-hispanic-students",
+   "title": "Louisiana's enrolment hits a post-Katrina low, and one group absorbs a third more of the loss than its share",
+   "type": "signal",
+   "summary": "Louisiana Department of Education October 2026 counts put public enrolment at about 652,000, down roughly 14,000 (2%) in a year and nearly 68,000 (over 9%) since 2019 — the lowest since the 2005 hurricane year, per Tulane's Cowen Institute. Hispanic students are about 12% of enrolment but accounted for 18% of the net loss, falling 3.1% against 2.1% overall; in New Orleans Hispanic/Latino enrolment fell nearly 7% and Black enrolment about 3%, with births in Orleans Parish down nearly 20% since 2019. A November Legislative Auditor report found traditional districts lost 35,000 students (5.6%) since 2021-22, rural districts worst at 8.2%.",
+   "so_what": "Per-pupil funding falls with the count while insurance, maintenance and building costs do not, so a disproportionate loss concentrated in one community drains exactly the schools with the thinnest reserves — and because enforcement-driven withdrawal shows up as absence rather than out-migration, districts lose the money before any demographic dataset tells them why.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "S-Social",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Demographics & Migration",
+   "source_name": "WRKF / WWNO (Louisiana Public Radio)",
+   "source_url": "https://www.wrkf.org/2026-12-07/louisiana-public-school-enrollment-falls-to-its-lowest-since-katrina",
+   "source_date": "2026-12-07",
+   "source_type": "news",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "daily-pe-collapses-while-sedentary-grade-improves",
+   "title": "Daily PE falls from 27% to 20% in two years while the sedentary-behaviour grade goes up",
+   "type": "signal",
+   "summary": "The Physical Activity Alliance's 2026 US Report Card on Physical Activity for Children and Youth, released 2 December 2026 as part of Global Matrix 5.0, holds the overall grade at D- but reports that the share of high school students attending daily physical education classes fell from 27% in 2023 to 20% in 2025. In the same period the Sedentary Behavior grade improved from D- to C- and organised sport participation rebounded to 57%. Only 25.5% of children meet the 60-minute daily guideline, with state rates ranging from 12.9% to 26.6%.",
+   "so_what": "The two indicators schools do not control — screen time and club sport — moved the right way while the one indicator schools wholly control moved the wrong way by seven points, which means the national activity deficit is now being produced inside the timetable rather than outside it, and the burden has shifted onto families who can pay for organised sport.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "S-Social",
+    "P-Political"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "Pennington Biomedical Research Center (LSU) / Physical Activity Alliance, via EurekAlert",
+   "source_url": "https://www.eurekalert.org/news-releases/1154229",
+   "source_date": "2026-12-02",
+   "source_type": "report",
+   "first_seen": "2026-12-10",
+   "sightings": 1
+  },
+  {
+   "id": "valve-cancels-next-fest-as-review-queue-buckles",
+   "title": "Valve cancels its flagship indie showcase because it cannot review the submissions fast enough",
+   "type": "signal",
+   "summary": "On 30 November 2026 Valve cancelled the 22 February - 1 March 2027 Steam Next Fest with no replacement, citing a substantial recent increase in games that pushed pre-release build review to as long as 12 business days in November and left new Steam Direct partners waiting longer than normal to onboard. October's festival had shown around 8,000 games; SteamDB release data put 2026 at over 29,000 new Steam releases against 21,170 in 2025. Already-registered February entrants were deregistered and the 8 December developer Q&A postponed, with Valve hiring reviewers and aiming to return 14-21 June 2027.",
+   "so_what": "The bottleneck that broke was qualified human attention, not compute: when the cost of producing a finished creative artefact collapses, the scarce good becomes someone competent to look at it — which is precisely the resource that exhibition-of-learning, capstone showcase and portfolio-based assessment quietly run on. A school that has taught students their work will be seen because they shipped it is teaching a theory of value the largest distributor in the medium has just publicly withdrawn.",
+   "likelihood": "actual",
+   "episteme": [
+    "T-Technological",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Gaming, VR, AR & Virtual Worlds",
+   "source_name": "SteamDB",
+   "source_url": "https://steamdb.com/en/steam/steam-next-fest-february-2027-cancelled",
+   "source_date": "2026-11-30",
+   "source_type": "news",
+   "first_seen": "2026-12-10",
+   "sightings": 1
   }
  ],
  "critical_uncertainties": [
@@ -15938,7 +16206,8 @@
     "Whether interaction architecture, rather than exposure time or access, becomes the variable that research, procurement and school policy actually regulate",
     "Whether other high-stakes professions follow clinicians in formalizing AI-free practice blocks",
     "Longitudinal data on whether AI-native cohorts underperform on unaided tasks at 3+ years",
-    "Whether adult co-presence - not exposure time, not access, not model choice - becomes the variable that early-years and lower-school AI policy actually regulates, and whether the co-presence sign reversal replicates beyond 18 children and one storytelling task"
+    "Whether adult co-presence - not exposure time, not access, not model choice - becomes the variable that early-years and lower-school AI policy actually regulates, and whether the co-presence sign reversal replicates beyond 18 children and one storytelling task",
+    "Whether affective cost - perceived difficulty, post-task stress - separates from persistence as the variable that predicts later subject avoidance, and whether any school measures it alongside time-on-task"
    ],
    "signals": [
     "generated-teaching-materials-78-percent-more-alike",
@@ -16018,11 +16287,15 @@
     "faculty-written-llm-proof-questions-answered-at-85-percent",
     "parent-presence-flips-childs-brain-response-to-ai",
     "chatbots-raise-peer-help-not-professional-help",
-    "teachers-ask-ai-to-simplify-without-naming-evidence"
+    "teachers-ask-ai-to-simplify-without-naming-evidence",
+    "ai-tutor-sustains-effort-but-not-relief",
+    "ai-partners-lose-relational-maintenance-not-trust",
+    "standalone-digital-programs-beat-teachers-when-the-vendor-pays",
+    "fifty-education-groups-ask-google-for-a-search-off-switch"
    ],
    "first_identified": "2026-08-13",
-   "last_revised": "2026-12-04",
-   "status_note": "Carried forward unrevised; no indicator fired and nothing this scan moves the poles. One item sits inside the question from an unexpected direction. EdWorkingPaper 26-1669 (Stanford, posted 4 December) coded 313,621 conversations between 26,239 US K-12 educators and Coteach, an assistant built for the Illustrative Mathematics curriculum, and found that nearly half of teachers' descriptions of a struggling student named no source for the claim at all, and that requests to simplify a task came with markedly less specific descriptions of struggle than requests about prerequisites. What a teacher asked for was better predicted by which lesson component they referenced than by their experience, usage frequency or school demographics. Every prior entry under this uncertainty asks what AI does to student capability; this one is the first to show AI instrumenting adult capability instead, and the finding is uncomfortable in the same shape - the most consequential move available to a teacher, lowering the demand of a task, is made on unevidenced intuition roughly half the time. It neither amplifies nor erodes; it reveals. Worth watching whether the conditional-amplification pole turns out to apply to teachers as readily as to students."
+   "last_revised": "2026-12-10",
+   "status_note": "Revised - one watch indicator added. The adolescent-sample indicator fired, and it fired against the erosion reading. A Cambridge RCT (Ennion and McLellan, British Journal of Educational Technology, released 30 November) randomised 149 students aged 16-18 to a human tutor, Khanmigo Lite, or an AI-disabled search engine over two 20-minute rounds of above-A-Level maths, with neither tutor giving direct answers. The AI group reported significantly more effort and attempted about 0.4 more questions - the opposite of persistence erosion - but perceived difficulty fell only 0.16 points against 0.39 with the human tutor, and post-task stress ran 19.2% in the AI group against 5.8% with a human. The poles do not move, because the result fits neither cleanly: capability was sustained and something else was not. What it exposes is that the existing watch list tracks persistence and interaction architecture but nothing about affective cost, which is the channel this result actually operates through, so an indicator has been added. Adjacent and unresolved: an Imperial College study of 241 participants (arXiv 2612.08725, 5 December) found null effects on trust, closeness, perceived competence and performance when a partner was disclosed as an LLM, with the single significant difference being markedly less relational maintenance - the output of collaboration preserved, the formation inside it not."
   },
   {
    "id": "cu-evidence",
@@ -16184,11 +16457,17 @@
     "private-or-unaccounted-enrollment-reaches-13-percent",
     "wrist-vs-hip-accelerometer-triples-pa-compliance",
     "brain-age-gap-is-forty-percent-measurement-error",
-    "school-experience-fails-to-buffer-aces-two-cohorts"
+    "school-experience-fails-to-buffer-aces-two-cohorts",
+    "standalone-digital-programs-beat-teachers-when-the-vendor-pays",
+    "england-trades-spelling-test-for-oracy-judgement",
+    "mainstreaming-shows-up-as-exit-not-as-test-scores",
+    "opm-meg-normative-map-ages-one-to-five",
+    "ai-tutor-sustains-effort-but-not-relief",
+    "daily-pe-collapses-while-sedentary-grade-improves"
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-12-08",
-   "status_note": "Revised - one watch indicator added, the first addition since 2 December. Four items landed inside this uncertainty in a single scan, and one of them opens a failure mode the existing watch list does not cover. A Bristol/Bradford study of 111 children aged 8-10 (medRxiv, 5 December) had each child wear hip- and wrist-mounted accelerometers simultaneously: wrist devices recorded 76.7 minutes/day of moderate-to-vigorous activity against 41.8 for the hip, and on the same children 67 per cent met the 60-minute guideline on wrist data against 20 per cent on hip data. About 52 per cent of the gap was movement classification, 40 per cent wear time, 8 per cent processing algorithm. The measurement choice is larger than almost any intervention effect a school could produce, which means a wellbeing or activity programme can be declared a success or a failure by procurement rather than by practice. The new indicator asks whether any school fixes wear location and processing algorithm contractually before a baseline is set. Three further items are consistent with the existing framing and do not move it: a Healthy Brain Network reliability study (127 young people aged 5-22, scanned twice per protocol in one session) put test-retest ICCs for the brain age gap at 0.56-0.71, implying 30-45 per cent of its variance is measurement error, with algorithms agreeing only at median r = 0.39; EdWorkingPaper 26-1648 found the share of US school-age children in private school or simply absent from enrolment data rose from 9.4 to 13.3 per cent between 2019-20 and 2024-25, which is a state losing the ability to count its own children; and a two-cohort test (ALSPAC n=6,906; Pelotas 2004 n=3,234) found little evidence that any of nine school experiences moderated the link between adverse childhood experiences and later anxiety or depression, a null that cuts at an outcome schools routinely claim."
+   "status_note": "Carried forward unrevised two days after the last revision; poles and watch list unchanged, but one indicator fired at national-policy scale. England's DfE opened a consultation on 30 November to make the statutory Year 6 grammar, punctuation and spelling test non-statutory from 2027/28 and replace it with a Year 6 teacher assessment of oracy built from work gathered across the year, explicitly 'rather than a new sit-down test', with Ofqual examining a stronger speaking role in GCSE English. That is the watch indicator on teacher judgment being rehabilitated as a measurement instrument, arriving as national policy rather than as school practice - and arriving without the moderation and inter-rater machinery the indicator assumes would come with it. Two further items sit inside the question without moving it. EdWorkingPaper 26-1646 (AIR, J-PAL, Denver Public Schools, 12 November) meta-analysed 68 RCTs of standalone digital programs and found g = 0.47 against in-person instruction, with declared conflict of interest reported as a moderator in the same table as personalisation and country income - efficacy evidence arriving pre-contaminated at the moderator level rather than through selective reporting, which the usual publication-bias checks will pass. And EdWorkingPaper 26-1653 (23 November, Danish administrative data) found peers 11% more likely to switch schools when a disabled student is mainstreamed, with harms concentrating entirely among switchers: the cost leaves the dataset before the dataset is collected, which is the evidence failure in its purest form."
   },
   {
    "id": "cu-credential",
@@ -16323,11 +16602,15 @@
     "experienced-workers-crowd-the-entry-rung",
     "stayer-multiplier-prices-stem-masters-down",
     "global-he-enrolment-peaks-2036-china-halves",
-    "trades-apprenticeships-surge-as-care-traineeships-fall"
+    "trades-apprenticeships-surge-as-care-traineeships-fall",
+    "h1b-fee-cut-university-hiring-by-a-third",
+    "louisiana-enrollment-loss-concentrates-on-hispanic-students",
+    "valve-cancels-next-fest-as-review-queue-buckles",
+    "england-trades-spelling-test-for-oracy-judgement"
    ],
    "first_identified": "2026-08-13",
    "last_revised": "2026-11-05",
-   "status_note": "Carried forward unrevised; no indicator fired. The scan's most consequential item does not fit any existing indicator, which is itself worth recording. Higher Education Strategy Associates (released 24 November) projects the worldwide 18-21 population rising only to 2035 and falling in most countries from 2036, with China's cohort dropping from 69.5 million to 33.5 million by 2046, falls of at least 20 per cent in Russia, Japan, Turkey, Iran and Spain, and decline in 31 of the 50 most populous countries including every country in Europe and the Americas. Every indicator on this uncertainty tests whether employers keep reading the credential. This tests something else: whether the credential stays scarce. A degree can hold its labour-market value perfectly well while the contest to obtain one evaporates, and that second path dissolves the college-preparatory premium just as completely, on a clock a current sixth-grader will outrun. It is a projection rather than an observation, so it does not move the poles, but the pole_b framing - portfolios and apprenticeships displacing transcripts - may be too narrow a description of how repricing could arrive. Separately, NCVER data to June 2026 reported by the Australian Industry Group on 2 December shows trade apprenticeship commencements up 9.2 per cent (electricians +23.7) while child carer traineeships fell 16.2 per cent and aged and disability carers 11.1 per cent, tracking where employer incentive payments were kept or withdrawn - a reminder that the pathway a cohort takes is currently set by a budget line, not by demand."
+   "status_note": "Carried forward unrevised; no indicator fired. The scan's item here attacks the destination rather than the credential. A National Foundation for American Policy analysis of USCIS data (reported 10 December) found initial-employment H-1B approvals fell 41% at Stanford, 38% at Princeton, 36% at Mayo Clinic and 33% at UCSF between FY2025 and FY2026 under the $100,000 petition fee, with the renewing proclamation conceding only about 700 individuals a year had employers willing to pay it. Every indicator on this uncertainty tests whether employers keep reading the credential. This tests whether the institutions the credential points at remain worth pointing at - the labs, teaching hospitals and graduate cohorts a college-preparatory premium implicitly sells access to, thinning years before any admissions statistic would register it. Separately, Valve cancelled its February 2027 Steam Next Fest on 30 November because pre-release build review had reached 12 business days against over 29,000 Steam releases in 2026: the scarce good in a portfolio economy turns out to be qualified attention, which is the quiet assumption under every demonstrated-capability pathway."
   },
   {
    "id": "cu-liability",
@@ -16447,11 +16730,14 @@
     "dmd-newborn-screening-benefit-unproven-no-committee",
     "special-education-pipeline-halves-as-demand-grows",
     "new-york-five-year-moratorium-on-ai-chatbot-toys",
-    "vietnam-draft-decree-bars-foreign-curricula-below-grade-10"
+    "vietnam-draft-decree-bars-foreign-curricula-below-grade-10",
+    "fifty-education-groups-ask-google-for-a-search-off-switch",
+    "whole-exome-fetal-sequencing-from-maternal-blood",
+    "mainstreaming-shows-up-as-exit-not-as-test-scores"
    ],
    "first_identified": "2026-09-02",
    "last_revised": "2026-11-16",
-   "status_note": "Carried forward unrevised; no indicator fired. Two items sit inside the question without moving it, and both show statutory duty arriving from outside education entirely. On 24 November Governor Hochul signed S.9408A/A.11144B, a five-year moratorium on manufacturing, distributing or selling in New York any toy with an embedded or integrated AI chatbot, effective 90 days after signing, enforced by the Attorney General at up to $15,000 per day. The statute defines its target by physical form rather than by function and names no educational exemption, so a conversational classroom robot or an AI tutor in a plush shell sits on the definitional line - and a national vendor will strip conversational features rather than litigate, which means the ed-tech a school can buy is shaped by toy law it was never consulted on. Separately, a draft decree from Vietnam's Ministry of Education and Training, sent for appraisal and reported 5 December, would bar Vietnamese nationals from international curricula below upper secondary, affecting about 15,600 preschool-to-lower-secondary students, with exemptions granted on diplomatic rather than educational grounds. That is a licence to teach made conditional on a national-identity bargain. Both belong to pole_a's shape - duty set elsewhere and absorbed - without yet demonstrating that it governs practice."
+   "status_note": "Carried forward unrevised; no indicator fired, and nothing this scan adds a duty. Two items are worth holding. On 10 December a coalition of more than 50 education organisations led by ISTE asked Google to let districts disable AI Overviews in Search while continuing to use Search, following a parent lawsuit filed 1 December over Gemini's depth of integration in education platforms. The request is for a toggle, not a ban, which concedes that the operative pedagogical decision is a vendor default - and the lawsuit is the first test of whether a school's duty extends to a configuration it cannot edit. Separately, Labcorp announced on 10 December an exclusive US partnership with First Genomic Insights for whole-exome fetal sequencing from maternal blood, roughly 23,000 genes without amniocentesis. If prenatal genomic risk dossiers become routine, schools will hold predictive claims about children before any observation exists - and the retention question this uncertainty already tracks for pastoral records will arrive for a record the school did not generate and cannot verify."
   },
   {
    "id": "cu-boundary",
@@ -16545,11 +16831,14 @@
     "ofqual-targets-wearables-and-english-history-nea",
     "metal-powder-bed-printer-early-bird-at-4999",
     "brain-age-gap-is-forty-percent-measurement-error",
-    "new-york-five-year-moratorium-on-ai-chatbot-toys"
+    "new-york-five-year-moratorium-on-ai-chatbot-toys",
+    "whole-exome-fetal-sequencing-from-maternal-blood",
+    "opm-meg-normative-map-ages-one-to-five",
+    "england-trades-spelling-test-for-oracy-judgement"
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-11-07",
-   "status_note": "Carried forward unrevised; no indicator fired, and the November Ofqual letter remains the most recent movement. Two adjacent items. The Healthy Brain Network reliability result - 30 to 45 per cent of a child's brain age gap is measurement error, with limits of agreement spanning years and algorithms agreeing at median r = 0.39 - matters here because the neuro-hardware arriving in schools will be read as evidence about the person, and this is the first clean demonstration that a scan-derived label about a child may not survive a repeat scan in the same session. A line drawn around the unaided person assumes the equipment at least measures reliably. Separately, SnowX showed the SnowPod at Formnext, a desktop laser powder bed fusion metal printer in 316L stainless with reservations opening 8 December at $4,999 against a $9,299 MSRP, where industrial equivalents start near $150,000. The boundary question there is not assessment but custody: respirable metal powder, a Class 4 laser and inert gas handling is a hazard regime no school makerspace risk assessment covers, so the gating variable on what a student may make shifts from budget to whether an adult will sign. Re-confirmed; no evidence either way on the poles in 31 days."
+   "status_note": "Carried forward unrevised; no indicator fired, and the November Ofqual letter remains the most recent movement. Two items extend the question backwards rather than sideways. SickKids announced on 1 December the first large-scale longitudinal map of functional brain development in children aged one to five, built with optically pumped magnetometer MEG - wearable, movement-tolerant sensors in child-sized helmets - across 111 children and over 400 scans (Communications Biology), finding aperiodic activity increasing across ages one to five, the reverse of the adolescent and adult pattern. Child-tolerant hardware plus a normative curve are the two preconditions for screening, which puts the first measurable boundary at pre-K entry rather than kindergarten. And Labcorp's whole-exome fetal sequencing partnership (10 December) moves a measurement of the person to before birth entirely. Taken with the brain-age reliability result already logged here, the pattern is that equipment is arriving to measure the child faster than anyone has established what the measurements mean - a line drawn around the unaided person assumes the instruments at least agree with themselves."
   }
  ],
  "verification": {
@@ -16559,6 +16848,54 @@
   "note": "Every source URL was fetched and checked against its claim; dates and figures corrected where the source disagreed."
  },
  "scenarios": [
+  {
+   "id": "sc-2026-12-10-fitted",
+   "date": "2026-12-10",
+   "title": "Fitted",
+   "year": 2034,
+   "axis": "Credential repriced to demonstrated capability × the equipped student accepted as the student",
+   "based_on": [
+    {
+     "id": "cu-credential",
+     "title": "Does the academic credential hold its economic value, or does the market reprice it?",
+     "pole": "Market reprices — portfolios, apprenticeships and demonstrated work displace transcripts at the point of entry; prestige fragments across multiple legitimate pathways."
+    },
+    {
+     "id": "cu-boundary",
+     "title": "Where does the student end and the equipment begin?",
+     "pole": "The equipped student is the student — the line collapses, assessment moves to what cannot be faked from outside the room, accommodation becomes the default frame for personal hardware, and the school governs data flows rather than possession."
+    }
+   ],
+   "premise": "By 2034 the hiring question is no longer what a young person studied but what they can be watched doing, and the instrument that answers it is the attested build: a logged, timestamped record of work produced under declared conditions. Georgia's 2031 amendments to its accommodation statute made personal assistive hardware a default entitlement rather than a case-by-case grant, and the practical effect at Mount Vernon was that the school stopped trying to distinguish assistive from augmenting and began provisioning instead. Every student in the Upper School works through a school-issued Studio profile — frames, model access, a capture layer — and every piece of work carries its configuration in the header. Admissions, transcripts and college counselling all still exist. They are simply no longer the thing employers read.",
+   "personas": [
+    {
+     "role": "Student",
+     "name": "Nadia Osei, 16, eleventh grade",
+     "vignette": "Wednesday, third period, the fabrication bay off the Innovation Diploma studio. Nadia is on her fourth attested build of the term — a water-reuse manifold for a Westside community garden, 41 hours logged, assist density 0.62. She knows 0.62 is high. She also knows the logistics firm that offered Deon an apprenticeship last spring read assist density as fluency, not dependence, because the employer's own people run at 0.7. What she cannot find anywhere in the record is the hour on Monday when the capture layer dropped and she solved the backflow problem alone. It does not appear. As far as the file is concerned, it did not happen."
+    },
+    {
+     "role": "Teacher",
+     "name": "Marcus Hale, studio engineering",
+     "vignette": "At Tuesday conferences a father asked him what his son could do without the rig. Marcus started an answer twice and then said he did not know. He has taught the boy for three semesters, watched him think, seen him recover from a bad design decision in real time — and none of that is a claim he can make in the school's language any more, because the school stopped collecting unaided performance in 2030 when it became a discrimination exposure to require it. He is good at reading configurations now. He has lost the sentence that begins 'Here is what Ezra himself is like when the work gets hard.'"
+    },
+    {
+     "role": "Parent",
+     "name": "Priya Raghunathan, mother of a senior",
+     "vignette": "The offer came through on Sunday: paid apprenticeship, logistics systems, starting July, no degree required, $58,400. Anika is seventeen. Priya read it four times before she reached the clause on page two. The offer is contingent on profile portability — the employer wants the Studio configuration transferred and the four-year build log with it, and the school's vendor charges $1,200 to release a student's history to a third party. She has paid $71,000 a year for eleven years and has just discovered that the thing her daughter is actually selling is held by someone else and priced separately."
+    },
+    {
+     "role": "Administrator",
+     "name": "Tom Brantley, Dean of Learning",
+     "vignette": "Thursday morning: a family wants their daughter assessed unaided, because the conservatory she is auditioning for in March still requires it, and Tom has to explain that the school has no instrument for that and no staff who have administered one in four years. Thursday afternoon: an incoming ninth grader from Charlotte arrives with a different vendor's stack and three years of logs the Studio profile cannot read, so her record begins at zero. Both conversations end the same way, with Tom saying the school is working on it, which is true, and that it is a transition problem, which he has stopped believing."
+    }
+   ],
+   "tension": "Something genuinely good happened here and it is easy to under-credit. For a century schools sorted children by what they could produce alone, in silence, under time — a measure that was never neutral, that punished processing differences and rewarded a narrow kind of nerve, and that no one could defend on the merits once it was examined. Mount Vernon stopped using it, and students who would have been sorted out at fourteen are being hired at seventeen on work anyone can inspect. The cost arrived inside the same decision, not alongside it: once capability is a property of a configuration, it is provisioned, priced, logged and revocable, and the school that freed its students from an unfair measure surrendered its ability to say anything about them apart from their equipment. The record that proves Anika's competence is the record her employer wants to own. And the hour Nadia worked alone is not a gap in the file — it is the one thing the file is built not to see.",
+   "provocations": [
+    "If the school can no longer describe a student apart from their configuration, what exactly is it certifying when it graduates them — and would it sign that claim in writing?",
+    "Who should hold a student's build log at eighteen: the student, the school, or the vendor that captured it? Mount Vernon can answer this contractually now, before a third party answers it in court.",
+    "Is there any performance the school should still require unaided — and if the honest answer is yes, is it prepared to defend that requirement against the accommodation claim it will certainly draw?"
+   ]
+  },
   {
    "id": "sc-2026-12-08-chain-of-custody",
    "date": "2026-12-08",
