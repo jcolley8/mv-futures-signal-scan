@@ -2,8 +2,8 @@
  "dashboard": "MV Futures Signal Scan",
  "owner": "Jared Colley, Chief Innovation Officer, Mount Vernon School & MV Ventures",
  "created": "2026-08-13",
- "last_updated": "2026-12-10",
- "scan_count": 53,
+ "last_updated": "2026-12-14",
+ "scan_count": 54,
  "cadence": "Daily, 12:00 PM ET",
  "memory_model": "cumulative",
  "signals": [
@@ -5917,7 +5917,8 @@
    "source_date": "2026-09-02",
    "source_type": "study",
    "first_seen": "2026-09-11",
-   "sightings": 1
+   "sightings": 1,
+   "archived": true
   },
   {
    "id": "irs-proposed-rule-race-conscious-aid-tax-exempt-schools",
@@ -6008,7 +6009,8 @@
    "source_date": "2026-09-02",
    "source_type": "study",
    "first_seen": "2026-09-12",
-   "sightings": 1
+   "sightings": 1,
+   "archived": true
   },
   {
    "id": "350000-ai-coaching-conversations-oversight",
@@ -6166,7 +6168,8 @@
    "source_date": "2026-09-04",
    "source_type": "study",
    "first_seen": "2026-09-12",
-   "sightings": 1
+   "sightings": 1,
+   "archived": true
   },
   {
    "id": "learning-reshapes-neural-manifold-geometry",
@@ -6392,7 +6395,8 @@
    "source_date": "2026-09-02",
    "source_type": "study",
    "first_seen": "2026-09-14",
-   "sightings": 1
+   "sightings": 1,
+   "archived": true
   },
   {
    "id": "compute-as-licensed-commodity-verification",
@@ -6438,7 +6442,8 @@
    "source_date": "2026-09-04",
    "source_type": "study",
    "first_seen": "2026-09-14",
-   "sightings": 1
+   "sightings": 1,
+   "archived": true
   },
   {
    "id": "sweden-pisa-2025-record-low-reading-maths",
@@ -6848,7 +6853,7 @@
    "source_date": "2026-09-16",
    "source_type": "news",
    "first_seen": "2026-09-17",
-   "sightings": 4
+   "sightings": 5
   },
   {
    "id": "agility-digit-5-ce-marked-humanoid",
@@ -13680,7 +13685,7 @@
    "source_date": "2026-11-06",
    "source_type": "news",
    "first_seen": "2026-11-07",
-   "sightings": 1
+   "sightings": 2
   },
   {
    "id": "a-game-launch-becomes-a-sanctioned-day-off",
@@ -16189,6 +16194,291 @@
    "source_type": "news",
    "first_seen": "2026-12-10",
    "sightings": 1
+  },
+  {
+   "id": "employers-rank-ai-tool-skill-last-for-new-hires",
+   "title": "Employers rank AI tool skill last among entry-level hiring criteria",
+   "type": "signal",
+   "summary": "A Lumina Foundation/Gallup survey of 2,500 US hiring decision-makers, reported 2 December 2026, found 68% say AI has changed the skills they want in early-career hires, yet 'ability to effectively use AI tools' ranked last at 30%. Top-ranked were communication (83%), civil discourse (69%), critical thinking (68%) and adaptability (65%); 48% say it is hard to find entry-level workers who excel at critical thinking. Against the prevailing narrative, 73% said degrees will maintain or gain value because of AI and 68% prefer a bachelor's candidate even where no degree is required.",
+   "so_what": "The scarce good employers name is not AI fluency but the capacity to disagree well in public - civil discourse at 69% is an extraordinary hiring criterion to see in a survey instrument. Schools bolting on AI-tools curricula may be building the competency employers rank lowest while under-investing in seminar, structured argument and oral defence.",
+   "likelihood": "actual",
+   "episteme": [
+    "EC-Economic",
+    "E-Educational",
+    "S-Social"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "HR Dive, reporting Lumina Foundation/Gallup employer survey",
+   "source_url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
+   "source_date": "2026-12-02",
+   "source_type": "news",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "llm-resume-screeners-penalise-better-qualifications",
+   "title": "Audit finds LLM resume screeners sometimes score better-qualified applicants lower",
+   "type": "signal",
+   "summary": "A paper posted to arXiv on 10 December 2026 (Cho, Berman and Black, arXiv:2612.17139) tested ten LLMs against synthetic and real resumes across seven job postings using controlled single-qualification edits. In 24% of tests, improving one job-relevant qualification left the score effectively unchanged or lower; in 16%, scores shifted on equally acceptable token choices such as C versus C#; in 20%, scores varied with the applicant's name. The authors note these inconsistencies rarely track demographic groups, so they evade both decision-level and group-level fairness audits.",
+   "so_what": "If adding a qualification can lower a machine score, 'build the record and it will speak for you' stops being reliably instrumental at the screening layer, and the hidden variance sits in formatting and token choice rather than merit. Schools that issue transcripts and portfolios should expect to be asked for machine-legible formats, and college counselling acquires a literacy it has never had to teach.",
+   "likelihood": "actual",
+   "episteme": [
+    "T-Technological",
+    "EC-Economic",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "arXiv (Cho, Berman and Black)",
+   "source_url": "https://arxiv.org/abs/2612.17139",
+   "source_date": "2026-12-10",
+   "source_type": "study",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "cps-replication-halves-ai-young-worker-employment-gap",
+   "title": "Household-survey replication halves the AI young-worker employment gap",
+   "type": "signal",
+   "summary": "A CPS-based study (arXiv:2612.08082, Bhardwaj, 141 monthly files January 2015 to October 2026) finds employment in the most AI-exposed occupations fell 9.0% for ages 22-25 relative to ages 35-49, roughly half the 19% gap from the payroll-based Brynjolfsson analysis. About 38% of the estimated gap comes from the 35-49 group rising (+3.6%) rather than the young falling (-5.7%), and against a 50-64 comparison the confidence interval includes zero. A 2018-19 placebo test is near zero.",
+   "so_what": "The story may be less 'AI is eating the first rung' than 'AI is making experienced workers more employable in the same occupations' - a compositional squeeze rather than a disappearance. That shifts the school's task from defending graduates against replacement toward getting them to the experience threshold where AI amplifies instead of substituting, which argues for earlier and denser real work rather than more coursework.",
+   "likelihood": "probable",
+   "episteme": [
+    "EC-Economic",
+    "T-Technological"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "arXiv (Bhardwaj)",
+   "source_url": "https://arxiv.org/pdf/2612.08082",
+   "source_date": "2026-12-09",
+   "source_type": "study",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "common-app-account-creators-fall-while-applications-climb",
+   "title": "Common App account creation falls for the first time since 2022 as applications per student rise",
+   "type": "signal",
+   "summary": "Common App's November 2026 deadline update (data through 1 November) reports 992,093 applicants, up only 1%, against 5,301,045 applications, up 6% - 5.34 applications per applicant versus 5.08. Account creators fell 2% to 1,980,780, the first decline since 2022-23. Applications to the most selective institutions rose 14%; test-score reporters fell 2% while non-reporters rose 5%; international applicants rose 9% (Pakistan +41%, Ghana +21%) against flat domestic numbers.",
+   "so_what": "Fewer students are entering the funnel while each fires more shots at more selective places - the behavioural fingerprint of cheap AI-assisted application production meeting a shrinking belief that the funnel is worth entering at all. The counselling bottleneck moves from 'help them apply' to 'help them decide whether to', and a rising application count should be read as falling confidence rather than rising ambition.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "EC-Economic",
+    "S-Social"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Labor & Economy",
+   "source_name": "Common App Deadline Update, November 2026",
+   "source_url": "https://www.commonapp.org/files/DAR/deadline-updates/2026-27/Common-App-Deadline-Update-2026-November.pdf",
+   "source_date": "2026-11-17",
+   "source_type": "data",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "oakland-vendor-air-purifier-pilot-becomes-attendance-evidence",
+   "title": "A vendor's own air-purifier pilot becomes a district's attendance evidence",
+   "type": "signal",
+   "summary": "On 2 December 2026 Oakland Unified's facilities committee was presented results of a four-school plug-in air purifier pilot run with Protect|ED, an indoor-air company, with sampling by Aerosol Research and Engineering Laboratories. Hoover and Global Family elementaries showed 41% and 22% less airborne bacteria than two control schools, and absences held steady at treated schools while rising at controls. The results were presented by a Protect|ED executive, not published in a journal; units cost roughly $2,500 each and phase one equipment ran $727,290.",
+   "so_what": "Attendance is becoming a procurement metric, which lets HVAC vendors rather than curriculum or counselling teams claim credit for chronic-absence gains and bid on that basis. A school may have a rigorous instrument-validation function and still find the evidence arriving in the facilities committee, which has none.",
+   "likelihood": "actual",
+   "episteme": [
+    "I-Environmental",
+    "EC-Economic",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "KALW",
+   "source_url": "https://www.kalw.org/bay-area-news/2026-12-07/could-cleaner-air-mean-more-kids-in-class-in-oakland-the-answer-is-yes",
+   "source_date": "2026-12-07",
+   "source_type": "news",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "young-voters-trust-local-election-officials-over-courts",
+   "title": "Young voters trust local election officials far more than national institutions",
+   "type": "signal",
+   "summary": "The Yale Youth Poll's Fall 2026 wave (fielded 10-24 November by Verasight; 3,413 registered voters with a 2,024-person under-35 oversample, plus or minus 2.2 points) found 71% trust their own local election officials against 60% for election officials generally, and 46% say their vote makes a big difference in local elections against 33% in presidential ones. Only 36% of voters aged 18-22 trust the Supreme Court, against 51% of those 65 and over.",
+   "so_what": "The civics problem is not generalised distrust but an inverted trust gradient - nearest institutions score highest while distant ones collapse. Civics instruction built on federal structures is teaching to the least-trusted layer, while the live pedagogical opening is local: county election offices, school boards, zoning, where students already believe participation registers.",
+   "likelihood": "actual",
+   "episteme": [
+    "P-Political",
+    "S-Social",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Climate, Civic & Society",
+   "source_name": "Yale Youth Poll, Institution for Social and Policy Studies",
+   "source_url": "https://youthpoll.yale.edu/fall-2026-results",
+   "source_date": "2026-12-01",
+   "source_type": "data",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "teen-daily-energy-drink-use-near-one-in-four",
+   "title": "Daily energy drink use reaches nearly one in four 12th graders",
+   "type": "signal",
+   "summary": "The 2026 Monitoring the Future survey (University of Michigan and NIDA, released 11 December 2026; 21,368 students at 269 schools surveyed in spring 2026) reports daily energy drink or energy shot use at 19% of 8th graders, 22% of 10th and 23% of 12th, up across all grades over five years. The same survey shows alcohol, cannabis and nicotine abstinence at or near record highs, with past-30-day abstinence at 91%, 83% and 70%.",
+   "so_what": "The substance actually scaling among adolescents is a legal, school-permitted stimulant that directly degrades the sleep on which every other intervention depends. The next substance fight in schools is not the vape but the vending machine, the athletics sponsorship and the caffeine culture built around AP workload.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "E-Educational",
+    "EC-Economic"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "University of Michigan News, Monitoring the Future 2026",
+   "source_url": "https://news.umich.edu/record-high-more-us-teens-than-ever-are-saying-no-to-drugs/",
+   "source_date": "2026-12-11",
+   "source_type": "study",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "adolescent-overdose-deaths-fall-39-percent-from-peak",
+   "title": "Adolescent overdose deaths fell 39% from their 2022 peak",
+   "type": "signal",
+   "summary": "A JAMA Pediatrics research letter published 14 December 2026 (King et al., Tufts, Yale School of Medicine and Mayo Clinic; CDC mortality data 2018-2024) finds US overdose deaths among 12-17 year-olds peaked at 721 in 2022 and fell 39% to 441 in 2024, with fentanyl-involved adolescent deaths down more than half from their 2023 peak to 248. Across 2018-2024 there were over 3,500 adolescent overdose deaths, 66% fentanyl-involved.",
+   "so_what": "The fentanyl-pill scare assembly, now standard in US secondary schools, is being delivered to a cohort whose risk is falling fast - the conditions that destroyed DARE's credibility, reassembled. Prevention programming that does not track its own denominator teaches students that the school's risk claims are unreliable, which is expensive the next time a claim is true.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "ME-Moral/Ethical",
+    "E-Educational"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Behavioral Health & Wellness",
+   "source_name": "Science News, reporting JAMA Pediatrics (King et al.)",
+   "source_url": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths",
+   "source_date": "2026-12-14",
+   "source_type": "journal",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "teen-saturday-job-collapses-forty-to-seventeen-percent",
+   "title": "The teenage part-time job has quietly collapsed across the Anglosphere",
+   "type": "trend",
+   "summary": "A Financial Times analysis carried by the Irish Times on 11 December 2026 reports the employment rate for UK 16-17 year-olds in full-time education fell from above 40% in 2000 to about 17% today. It cites OECD PISA 2022 data showing 84% of 15-year-olds work in the Netherlands against 31% in Portugal, and an OECD review in which 27 of 31 longitudinal studies linked teenage part-time work to better later outcomes, including lower NEET rates and higher adult earnings.",
+   "so_what": "If paid work is the developmental input that most reliably predicts later labour-market outcomes, the independent-school extracurricular arms race has been substituting a weaker signal for a stronger one for twenty years. Credit-bearing supervised paid work becomes a differentiating programme rather than a remedial track - and the hardest objection to it is that families bought out of exactly that.",
+   "likelihood": "probable",
+   "episteme": [
+    "EC-Economic",
+    "E-Educational",
+    "S-Social"
+   ],
+   "horizon": 2,
+   "timeline": "3-6",
+   "sector": "Labor & Economy",
+   "source_name": "The Irish Times (Financial Times, Sarah O'Connor)",
+   "source_url": "https://www.irishtimes.com/business/2026/12/11/who-killed-the-teen-saturday-job/",
+   "source_date": "2026-12-11",
+   "source_type": "news",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "us-household-mobility-hits-lowest-rate-ever-recorded",
+   "title": "US household mobility hits the lowest rate in CPS history",
+   "type": "driver",
+   "summary": "A Harvard Joint Center for Housing Studies report covered on 10 December 2026 finds 7.5% of US households moved in the past year, the lowest in Current Population Survey records, with homeowner mobility at 3.2% for 2024-2026 against 4.1% in 2021-2023. Moves motivated by 'better housing or neighborhood' fell 34%, from roughly 700,000 homeowner households a year to about 460,000. Nearly half of existing mortgages sit below 4% while 30-year rates have stayed above 6.5% since 2023.",
+   "so_what": "The dominant American school-choice mechanism - buy into the catchment - is seizing up, so demand that used to express itself as relocation reroutes into transfer, ESA and voucher use, online enrolment and private day schools. Atlanta independent schools should expect a less geographically mobile but far more choice-shopping applicant pool, and feeder patterns that stop refreshing because the neighbourhoods behind them stop turning over.",
+   "likelihood": "actual",
+   "episteme": [
+    "EC-Economic",
+    "S-Social",
+    "E-Educational"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Demographics & Migration",
+   "source_name": "RISMedia, reporting Harvard Joint Center for Housing Studies",
+   "source_url": "https://rismedia.com/2026/12/10/staying-put-homeowner-mobility-increasingly-entrenched-new-report-says",
+   "source_date": "2026-12-10",
+   "source_type": "report",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "bambu-lab-becomes-childrens-curriculum-publisher-via-makerkids",
+   "title": "A 3D printer vendor quietly became a children's curriculum publisher",
+   "type": "signal",
+   "summary": "Bambu Lab opened the worldwide public beta of MakerKids on 25 November 2026, a free project platform delivered through MakerWorld and the Bambu Handy app with content banded by age 3-6, 6-12 and 12+, including no-CAD design tools and NFC-tagged multilingual story models. It launched alongside the P3C, a tool-changing multi-material printer at $1,149 with six-second material switching, roughly half the price of the $2,499 H3C flagship.",
+   "so_what": "The hardware vendor is now also the pedagogy vendor, shipping sequenced age-banded making content straight into homes with no school intermediary. The school makerspace stops being where students first meet fabrication and becomes the place that has to assess, extend or compete with what a parent already bought - which is the LMS problem arriving in the one domain schools thought was theirs.",
+   "likelihood": "actual",
+   "episteme": [
+    "E-Educational",
+    "T-Technological",
+    "EC-Economic"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Robotics & Fabrication",
+   "source_name": "3DPrint.com",
+   "source_url": "https://3dprint.com/337814/bambu-lab-brings-flagship-3d-printing-to-half-the-price-and-targets-a-new-generation-of-makers/",
+   "source_date": "2026-11-30",
+   "source_type": "news",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "households-paid-to-film-28000-hours-of-chores",
+   "title": "28,000 hours of filmed housework sold as robot training data",
+   "type": "signal",
+   "summary": "In an SEC Exhibit 99.1 filed 2 December 2026, Nexscient reported that its subsidiary Flipside AI completed and delivered more than 28,000 hours of first-person video of household activity, recorded in hundreds of real homes between January and August 2026 and sold to an unnamed US robotics AI customer. The operation scaled from a Metro Manila pilot to a nationwide Philippine contributor network of over 600 people, and cites industry estimates of 100 million to 1 billion hours of egocentric video needed within two to three years.",
+   "so_what": "Domestic competence - folding, cooking, tidying - is being converted into a traded commodity filmed by low-wage workers in the Global South, so the life skills schools teach are simultaneously being captured as training data for the machines that will perform them. The supply gap is three to four orders of magnitude wide, which makes institutions holding dense unrecorded footage of ordinary human activity an obvious next source.",
+   "likelihood": "actual",
+   "episteme": [
+    "EC-Economic",
+    "ME-Moral/Ethical",
+    "T-Technological"
+   ],
+   "horizon": 2,
+   "timeline": "0-2",
+   "sector": "Robotics & Fabrication",
+   "source_name": "US SEC EDGAR, Nexscient Inc. Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/nexscient_ex991.htm",
+   "source_date": "2026-12-02",
+   "source_type": "report",
+   "first_seen": "2026-12-14",
+   "sightings": 1
+  },
+  {
+   "id": "adolescents-aged-faster-than-adults-during-pandemic",
+   "title": "Only adolescents showed stress-linked epigenetic ageing in a pandemic cohort",
+   "type": "signal",
+   "summary": "A PNAS study (Schowe et al., published 3 November 2026) using the German TwinLife Epigenetic Change Satellite compared salivary DNA methylation collected before March 2020 with follow-ups in 2021-22 across 1,028 people: 359 children (mean 9.5 years), 385 adolescents (mean 15.5) and 284 adults (mean 24.3). Adolescents were the only group in which perceived pandemic burden predicted accelerated biological ageing (DunedinPACE beta = 0.04, adjusted p = 0.01); no pandemic-stressor associations were significant in adults.",
+   "so_what": "Schooling disruption now has a molecular receipt attached to one specific age band, which moves the argument from learning loss to measurable developmental cost. It is foreseeable that a parent, litigator or insurer eventually asks a school to justify a closure, a schedule or a workload against a biomarker rather than a test score.",
+   "likelihood": "actual",
+   "episteme": [
+    "S-Social",
+    "E-Educational",
+    "ME-Moral/Ethical"
+   ],
+   "horizon": 1,
+   "timeline": "0-2",
+   "sector": "Biotechnology",
+   "source_name": "Proceedings of the National Academy of Sciences",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752343/",
+   "source_date": "2026-11-03",
+   "source_type": "journal",
+   "first_seen": "2026-12-14",
+   "sightings": 1
   }
  ],
  "critical_uncertainties": [
@@ -16291,11 +16581,13 @@
     "ai-tutor-sustains-effort-but-not-relief",
     "ai-partners-lose-relational-maintenance-not-trust",
     "standalone-digital-programs-beat-teachers-when-the-vendor-pays",
-    "fifty-education-groups-ask-google-for-a-search-off-switch"
+    "fifty-education-groups-ask-google-for-a-search-off-switch",
+    "employers-rank-ai-tool-skill-last-for-new-hires",
+    "adolescents-aged-faster-than-adults-during-pandemic"
    ],
    "first_identified": "2026-08-13",
    "last_revised": "2026-12-10",
-   "status_note": "Revised - one watch indicator added. The adolescent-sample indicator fired, and it fired against the erosion reading. A Cambridge RCT (Ennion and McLellan, British Journal of Educational Technology, released 30 November) randomised 149 students aged 16-18 to a human tutor, Khanmigo Lite, or an AI-disabled search engine over two 20-minute rounds of above-A-Level maths, with neither tutor giving direct answers. The AI group reported significantly more effort and attempted about 0.4 more questions - the opposite of persistence erosion - but perceived difficulty fell only 0.16 points against 0.39 with the human tutor, and post-task stress ran 19.2% in the AI group against 5.8% with a human. The poles do not move, because the result fits neither cleanly: capability was sustained and something else was not. What it exposes is that the existing watch list tracks persistence and interaction architecture but nothing about affective cost, which is the channel this result actually operates through, so an indicator has been added. Adjacent and unresolved: an Imperial College study of 241 participants (arXiv 2612.08725, 5 December) found null effects on trust, closeness, perceived competence and performance when a partner was disclosed as an LLM, with the single significant difference being markedly less relational maintenance - the output of collaboration preserved, the formation inside it not."
+   "status_note": "Carried forward unrevised four days after the last revision; no indicator fired and the poles do not move. The scan's nearest item attacks the question from the demand side rather than the capability side: a Lumina Foundation/Gallup survey of 2,500 US hiring decision-makers (reported 2 December) found 68% say AI has changed what they want in early-career hires, but 'ability to effectively use AI tools' ranked last at 30%, behind communication (83%), civil discourse (69%), critical thinking (68%) and adaptability (65%), with 48% reporting difficulty finding entry-level workers who excel at critical thinking. That is not evidence for amplification or for deskilling - employers are reporting on a stock of capability whose formation they cannot see - but it does establish that the market is pricing the exact dispositions both poles agree are at stake, which makes the question's resolution economically legible sooner than expected. Held adjacent without moving anything: a PNAS study of the German TwinLife cohort (Schowe et al., 3 November, n=1,028) found perceived pandemic burden predicted accelerated epigenetic ageing in adolescents only (DunedinPACE beta=0.04, adjusted p=0.01), with no significant stressor associations in adults - a reminder that this age band registers environmental load differently from the adults designing the interventions."
   },
   {
    "id": "cu-evidence",
@@ -16463,11 +16755,14 @@
     "mainstreaming-shows-up-as-exit-not-as-test-scores",
     "opm-meg-normative-map-ages-one-to-five",
     "ai-tutor-sustains-effort-but-not-relief",
-    "daily-pe-collapses-while-sedentary-grade-improves"
+    "daily-pe-collapses-while-sedentary-grade-improves",
+    "oakland-vendor-air-purifier-pilot-becomes-attendance-evidence",
+    "adolescent-overdose-deaths-fall-39-percent-from-peak",
+    "adolescents-aged-faster-than-adults-during-pandemic"
    ],
    "first_identified": "2026-09-07",
    "last_revised": "2026-12-08",
-   "status_note": "Carried forward unrevised two days after the last revision; poles and watch list unchanged, but one indicator fired at national-policy scale. England's DfE opened a consultation on 30 November to make the statutory Year 6 grammar, punctuation and spelling test non-statutory from 2027/28 and replace it with a Year 6 teacher assessment of oracy built from work gathered across the year, explicitly 'rather than a new sit-down test', with Ofqual examining a stronger speaking role in GCSE English. That is the watch indicator on teacher judgment being rehabilitated as a measurement instrument, arriving as national policy rather than as school practice - and arriving without the moderation and inter-rater machinery the indicator assumes would come with it. Two further items sit inside the question without moving it. EdWorkingPaper 26-1646 (AIR, J-PAL, Denver Public Schools, 12 November) meta-analysed 68 RCTs of standalone digital programs and found g = 0.47 against in-person instruction, with declared conflict of interest reported as a moderator in the same table as personalisation and country income - efficacy evidence arriving pre-contaminated at the moderator level rather than through selective reporting, which the usual publication-bias checks will pass. And EdWorkingPaper 26-1653 (23 November, Danish administrative data) found peers 11% more likely to switch schools when a disabled student is mainstreamed, with harms concentrating entirely among switchers: the cost leaves the dataset before the dataset is collected, which is the evidence failure in its purest form."
+   "status_note": "Carried forward unrevised; no indicator fired, but the pattern named six days ago - efficacy evidence arriving pre-contaminated rather than selectively reported - recurred in a new venue. On 2 December, Oakland Unified's facilities committee received results of a four-school plug-in air-purifier pilot showing 41% and 22% less airborne bacteria at Hoover and Global Family elementaries than at two control schools, with absences flat at treated schools while rising at controls. The data were presented by an executive of Protect|ED, the vendor, with phase-one equipment at $727,290 and no journal publication. What is new is not the conflict of interest but the committee: this arrived at facilities, not at academics, and attendance - the school's most consequential operational number - was the outcome claimed. A school can have a rigorous instrument-validation function and still have it sit in the wrong room. Not treated as movement because the existing indicator on accreditors asking how a school validates its instruments already contains this; what the recurrence suggests is that the answer will have to cover procurement committees, not just the academic office."
   },
   {
    "id": "cu-credential",
@@ -16484,7 +16779,8 @@
     "Whether parental willingness to pay for a college-preparatory premium tracks the collapse in stated valuation of the degree, or decouples from it",
     "Whether degree-holders keep crowding downward into sub-degree and school-leaver roles — and whether employers begin screening them out of those roles as overqualified, which would close the alternative pathway from both ends",
     "Whether the top achievement quartile's four-year enrolment retreat persists past the 2022 cohort or reverts — this is the demand-side test, and it is the cohort a college-preparatory school is built to serve",
-    "Whether the July 2027 transfer-credit and competency-documentation rules produce real credit portability in practice, or whether receiving institutions absorb the written-reasons requirement as boilerplate and deny at the same rate"
+    "Whether the July 2027 transfer-credit and competency-documentation rules produce real credit portability in practice, or whether receiving institutions absorb the written-reasons requirement as boilerplate and deny at the same rate",
+    "Whether machine screening introduces enough noise into how credentials are read that the credential's market value decouples from its signal quality - a degree that still pays while no longer reliably transmitting what the holder did"
    ],
    "signals": [
     "teacher-prep-leaves-ai-to-individual-instructors",
@@ -16606,11 +16902,16 @@
     "h1b-fee-cut-university-hiring-by-a-third",
     "louisiana-enrollment-loss-concentrates-on-hispanic-students",
     "valve-cancels-next-fest-as-review-queue-buckles",
-    "england-trades-spelling-test-for-oracy-judgement"
+    "england-trades-spelling-test-for-oracy-judgement",
+    "employers-rank-ai-tool-skill-last-for-new-hires",
+    "llm-resume-screeners-penalise-better-qualifications",
+    "cps-replication-halves-ai-young-worker-employment-gap",
+    "common-app-account-creators-fall-while-applications-climb",
+    "teen-saturday-job-collapses-forty-to-seventeen-percent"
    ],
    "first_identified": "2026-08-13",
-   "last_revised": "2026-11-05",
-   "status_note": "Carried forward unrevised; no indicator fired. The scan's item here attacks the destination rather than the credential. A National Foundation for American Policy analysis of USCIS data (reported 10 December) found initial-employment H-1B approvals fell 41% at Stanford, 38% at Princeton, 36% at Mayo Clinic and 33% at UCSF between FY2025 and FY2026 under the $100,000 petition fee, with the renewing proclamation conceding only about 700 individuals a year had employers willing to pay it. Every indicator on this uncertainty tests whether employers keep reading the credential. This tests whether the institutions the credential points at remain worth pointing at - the labs, teaching hospitals and graduate cohorts a college-preparatory premium implicitly sells access to, thinning years before any admissions statistic would register it. Separately, Valve cancelled its February 2027 Steam Next Fest on 30 November because pre-release build review had reached 12 business days against over 29,000 Steam releases in 2026: the scarce good in a portfolio economy turns out to be qualified attention, which is the quiet assumption under every demonstrated-capability pathway."
+   "last_revised": "2026-12-14",
+   "status_note": "Revised - one watch indicator added, and the lead indicator fired against the repricing reading. A CPS-based replication (arXiv 2612.08082, 141 monthly files to October 2026) puts the employment decline in the most AI-exposed occupations at 9.0% for ages 22-25 relative to 35-49, roughly half the 19% payroll-based figure this uncertainty has tracked since August; against a 50-64 comparison the confidence interval includes zero, a 2018-19 placebo is near zero, and about 38% of the estimated gap comes from the 35-49 group rising (+3.6%) rather than the young falling (-5.7%). That is a compositional squeeze, not a vanishing first rung. The demand side points the same way: 73% of 2,500 hiring decision-makers told Lumina/Gallup that degrees will maintain or gain value because of AI, and 68% still prefer a bachelor's candidate where no degree is required. The indicator added covers a channel the watch list did not have. An arXiv audit of ten LLM resume screeners (2612.17139, 10 December) found that in 24% of controlled tests, improving a single job-relevant qualification left the score unchanged or lower; in 16% the score moved on equally-acceptable token choices such as C versus C#; in 20% it moved with the applicant's name - and the authors note these inconsistencies rarely track demographic groups, so they pass both decision-level and group-level fairness audits. The credential can hold its price while ceasing to be read. Counter-pressure on the supply side: Common App's November update shows applicants up 1% to 992,093 but applications up 6% to 5,301,045, with account creators down 2% - the first decline since 2022-23 - and applications to the most selective institutions up 14%."
   },
   {
    "id": "cu-liability",
@@ -16733,11 +17034,13 @@
     "vietnam-draft-decree-bars-foreign-curricula-below-grade-10",
     "fifty-education-groups-ask-google-for-a-search-off-switch",
     "whole-exome-fetal-sequencing-from-maternal-blood",
-    "mainstreaming-shows-up-as-exit-not-as-test-scores"
+    "mainstreaming-shows-up-as-exit-not-as-test-scores",
+    "households-paid-to-film-28000-hours-of-chores",
+    "oakland-vendor-air-purifier-pilot-becomes-attendance-evidence"
    ],
    "first_identified": "2026-09-02",
    "last_revised": "2026-11-16",
-   "status_note": "Carried forward unrevised; no indicator fired, and nothing this scan adds a duty. Two items are worth holding. On 10 December a coalition of more than 50 education organisations led by ISTE asked Google to let districts disable AI Overviews in Search while continuing to use Search, following a parent lawsuit filed 1 December over Gemini's depth of integration in education platforms. The request is for a toggle, not a ban, which concedes that the operative pedagogical decision is a vendor default - and the lawsuit is the first test of whether a school's duty extends to a configuration it cannot edit. Separately, Labcorp announced on 10 December an exclusive US partnership with First Genomic Insights for whole-exome fetal sequencing from maternal blood, roughly 23,000 genes without amniocentesis. If prenatal genomic risk dossiers become routine, schools will hold predictive claims about children before any observation exists - and the retention question this uncertainty already tracks for pastoral records will arrive for a record the school did not generate and cannot verify."
+   "status_note": "Carried forward unrevised; no indicator fired and nothing this scan adds a duty. One item sits inside the question without moving it. In an SEC Exhibit 99.1 filed 2 December, Nexscient reported its subsidiary Flipside AI had delivered more than 28,000 hours of first-person video of household activity, recorded in hundreds of real homes across the Philippines between January and August 2026 by a contributor network of over 600 people, to an unnamed US robotics customer, citing industry demand of 100 million to 1 billion hours within two to three years. The relevance here is not robots but consent architecture: a market now exists that pays households to be recorded doing ordinary things, at a scale that will require new supply. Schools already hold the densest unrecorded footage of children in ordinary activity, and the duty question this uncertainty tracks for pastoral records will arrive for camera data the school collected for safeguarding and never contemplated licensing."
   },
   {
    "id": "cu-boundary",
@@ -16752,7 +17055,8 @@
     "A district or independent school publishing a device policy that distinguishes by data flow rather than by possession",
     "Consumer neural hardware reaching a school-payable price with a documented educational or accommodation use case",
     "A national screen ban whose scope extends past instructional time — Denmark's playground clause is the first test of whether that survives contact with accommodation law",
-    "Whether display-and-camera eyewear is dispensed on prescription through optical retail — and whether any school writes a device rule that distinguishes a corrective lens from a rendering one"
+    "Whether an examination board, accreditor or athletics association writes a rule that distinguishes prescription eyewear from device eyewear now that the optical channel has merged them - and what a school does in the interval before one exists",
+    "Whether camera-and-display eyewear reaches the price and channel at which a school could be expected to supply it as an accommodation rather than prohibit it"
    ],
    "signals": [
     "organoid-computing-pass-fail-benchmark",
@@ -16834,11 +17138,12 @@
     "new-york-five-year-moratorium-on-ai-chatbot-toys",
     "whole-exome-fetal-sequencing-from-maternal-blood",
     "opm-meg-normative-map-ages-one-to-five",
-    "england-trades-spelling-test-for-oracy-judgement"
+    "england-trades-spelling-test-for-oracy-judgement",
+    "households-paid-to-film-28000-hours-of-chores"
    ],
    "first_identified": "2026-09-07",
-   "last_revised": "2026-11-07",
-   "status_note": "Carried forward unrevised; no indicator fired, and the November Ofqual letter remains the most recent movement. Two items extend the question backwards rather than sideways. SickKids announced on 1 December the first large-scale longitudinal map of functional brain development in children aged one to five, built with optically pumped magnetometer MEG - wearable, movement-tolerant sensors in child-sized helmets - across 111 children and over 400 scans (Communications Biology), finding aperiodic activity increasing across ages one to five, the reverse of the adolescent and adult pattern. Child-tolerant hardware plus a normative curve are the two preconditions for screening, which puts the first measurable boundary at pre-K entry rather than kindergarten. And Labcorp's whole-exome fetal sequencing partnership (10 December) moves a measurement of the person to before birth entirely. Taken with the brain-age reliability result already logged here, the pattern is that equipment is arriving to measure the child faster than anyone has established what the measurements mean - a line drawn around the unaided person assumes the instruments at least agree with themselves."
+   "last_revised": "2026-12-14",
+   "status_note": "Revised - the optical-channel indicator fired and has been retired and replaced. Google's Samsung-built AI glasses went on sale 10 December from $395, sold through Warby Parker and Gentle Monster rather than electronics retail, with sub-half-second assistant response; Snap's Specs began shipping 3 December at $2,195, a price gap of roughly five and a half to one between the optician channel and the AR channel. The indicator asked whether display-and-camera eyewear would be dispensed on prescription through optical retail. It has been, at a price that puts it inside ordinary family eyewear spending, which closes that question and opens the one that follows: no device policy written around phones or wearables survives contact with a student who is wearing corrective lenses, because enforcement would require asking a child to take off the glasses they need to see. The replacement indicators move to what fills the gap - whether a rule-writing body distinguishes the two, and whether the accommodation logic inverts from prohibition to provision."
   }
  ],
  "verification": {
@@ -16848,6 +17153,54 @@
   "note": "Every source URL was fetched and checked against its claim; dates and figures corrected where the source disagreed."
  },
  "scenarios": [
+  {
+   "id": "sc-2026-12-14-within-tolerance",
+   "date": "2026-12-14",
+   "title": "Within Tolerance",
+   "year": 2033,
+   "axis": "Evidence outsourced x Liability as governor",
+   "based_on": [
+    {
+     "id": "cu-evidence",
+     "title": "Can a school still know what is true about its own students?",
+     "pole": "Evidence outsourced — inherited instruments are retained at unknown validity and the gap is managed with vendors, disclaimers and legal review; decisions continue to be made on numbers nobody in the building can audit."
+    },
+    {
+     "id": "cu-liability",
+     "title": "Does institutional liability become the real governor of what schools may do?",
+     "pole": "Liability as governor — documented duty sets the boundary of practice; policy, retention schedules and counsel shape what teachers write down, what schools screen for, and what technology can be adopted."
+    }
+   ],
+   "premise": "By 2033 almost no American school generates its own evidence about its own students. Reading fluency, attention regulation, wellbeing risk and writing provenance all arrive as certified instruments from three or four vendors, each reading indemnified and each delivered as a number inside a published tolerance band. The settlement that emerged from six years of duty-of-care litigation is simple and unglamorous: a school discharges its obligation by acting on a certified reading that sits within tolerance, and acquires exposure the moment it substitutes its own judgment for one. Mount Vernon licenses the Meridian suite, as does every independent school in Atlanta above about forty thousand dollars. The gains are real and nobody disputes them. Flags arrive in days rather than terms, the children who used to fall through the gaps do not, and parent disputes have fallen by roughly four fifths.",
+   "personas": [
+    {
+     "role": "Student",
+     "name": "Dayo Fasanya, 10th grade",
+     "vignette": "Wednesday, third period. Dayo's history essay comes back with an amber chip in the corner: provenance index 0.71, within tolerance, grade stands. He wrote the whole thing himself at his grandmother's kitchen table, no assistance, and he knows better than to say so, because Teni three seats over ran hers through two drafting agents and scored 0.74. What Dayo has actually learned this year is the shape of the band. Shorter sentences early. One deliberate revision loop the logger can see. He is sixteen and he writes, competently and without resentment, for an instrument."
+    },
+    {
+     "role": "Teacher",
+     "name": "Priya Raman, 9th grade humanities",
+     "vignette": "Thursday, her free block, and Priya is looking at Marisol Ortega's engagement index: 68, within tolerance, no action indicated. Priya has taught Marisol for fourteen weeks and watched her stop speaking in seminar sometime around Halloween. To record that, she opens the Professional Dissent form, which routes to the Dean and then to counsel, and which she has been told, kindly and twice, to use sparingly. Last year she filed eleven. This year, two. She closes the laptop, finds Marisol at lunch, and has the conversation off the record, where it cannot help her."
+    },
+    {
+     "role": "Parent",
+     "name": "Rebecca Dunn, mother of a 7th grader",
+     "vignette": "Tuesday, nine-forty at night, Rebecca is on page nine of Nadia's quarterly Learner Profile. Fourteen pages, forty-one indicators, every one with a vendor mark and a confidence interval, and it is beautiful work, far better than the three paragraphs of hedged prose her own school sent home. She has read it twice and she still cannot find out whether her daughter has a friend. There is no field for it. She writes to the advisor anyway and gets a conference on the fifteenth, at which a kind man reads her the numbers she has already read."
+    },
+    {
+     "role": "Administrator",
+     "name": "Marcus Yeboah, Associate Head for Academics",
+     "vignette": "Thursday afternoon, the insurance renewal. The broker's sheet quotes two columns: certified instrumentation, or not. The gap is three hundred and forty thousand dollars, roughly four tuitions. Marcus knows the attention instrument has never been validated on a population like Mount Vernon's, because he asked in 2031 and got a letter saying the question was commercially sensitive. He also knows the school's design-and-innovation identity is why Meridian gave them early-adopter pricing in the first place. He initials the certified column at 4:20, walks to carpool, and is genuinely good with the children there."
+    }
+   ],
+   "tension": "Nothing in this school is being done badly. The instruments are better than what they replaced, the flags are faster, and far fewer children are missed - that is not a consolation prize, it is the whole reason the arrangement held. But liability made the certified reading the only defensible description of a child, and the certified reading is the one thing the school did not write. So Priya's fourteen weeks of noticing has no standing, Rebecca's question has no field, and Dayo has correctly worked out that the thing being assessed is his legibility to an instrument rather than his understanding. The school has become more reliable and less knowing in the same motion, and there was never a meeting at which anyone chose that; there was a premium differential, a tolerance band, and a form that routes to counsel.",
+   "provocations": [
+    "If a teacher's fourteen weeks of direct observation carries no evidentiary standing against a certified index, what exactly are we paying teachers for - and should we say so out loud in the faculty handbook?",
+    "Would Mount Vernon accept a measurably higher rate of missed children in exchange for keeping the authority to describe its own students, and what number of missed children would make that trade indefensible?",
+    "What is the first instrument we would refuse to license, knowing the premium differential it would cost, and who on the board has to sign that refusal?"
+   ]
+  },
   {
    "id": "sc-2026-12-10-fitted",
    "date": "2026-12-10",
